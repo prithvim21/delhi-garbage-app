@@ -1,0 +1,492 @@
+[
+  {
+    "ac_no": 1,
+    "constituency_name": "NARELA",
+    "mla_name": "Raj Karan Khatri",
+    "phone_number": "9212049876, 9310049876",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 2,
+    "constituency_name": "BURARI",
+    "mla_name": "Sanjeev Jha",
+    "phone_number": "9953456787, 8588833505, 8588833261",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 3,
+    "constituency_name": "TIMARPUR",
+    "mla_name": "Surya Prakash Khatri",
+    "phone_number": "9810019166",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 4,
+    "constituency_name": "ADARSH NAGAR",
+    "mla_name": "Raj Kumar Bhatia",
+    "phone_number": "9811058810, 9899441801",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 5,
+    "constituency_name": "BADLI",
+    "mla_name": "Aahir Deepak Chaudharyy",
+    "phone_number": "9811195222, 9999155551",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 6,
+    "constituency_name": "RITHALA",
+    "mla_name": "Kulwant Rana",
+    "phone_number": "9810756111, 9810676111",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 7,
+    "constituency_name": "BAWANA",
+    "mla_name": "Ravinder Indraj Singh",
+    "phone_number": "9818335996, 9811928458",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 8,
+    "constituency_name": "MUNDKA",
+    "mla_name": "Gajender Drall",
+    "phone_number": "9818382189",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 9,
+    "constituency_name": "KIRARI",
+    "mla_name": "Anil Jha",
+    "phone_number": "9999968886",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 10,
+    "constituency_name": "SULTANPUR MAJRA",
+    "mla_name": "Mukesh Kumar Ahlawat",
+    "phone_number": "9990968261, 9250668261",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 11,
+    "constituency_name": "NANGLOI JAT",
+    "mla_name": "Manoj Kumar Shokeen",
+    "phone_number": "9811299199",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 12,
+    "constituency_name": "MANGOL PURI ",
+    "mla_name": "Raj Kumar Chauhan",
+    "phone_number": "9811577789",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 13,
+    "constituency_name": "ROHINI",
+    "mla_name": "Vijender Gupta",
+    "phone_number": "9873427234",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 14,
+    "constituency_name": "SHALIMAR BAGH",
+    "mla_name": "Rekha Gupta",
+    "phone_number": "8130892054, 9810167874",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 15,
+    "constituency_name": "SHAKUR BASTI",
+    "mla_name": "Karnail Singh",
+    "phone_number": "8950355555, 7070700641",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 16,
+    "constituency_name": "TRI NAGAR",
+    "mla_name": "Tilak Ram Gupta",
+    "phone_number": "9313615517, 9873342000",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 17,
+    "constituency_name": "WAZIRPUR",
+    "mla_name": "Poonam Sharma",
+    "phone_number": "8888886537",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 18,
+    "constituency_name": "MODEL TOWN",
+    "mla_name": "Ashok Goel",
+    "phone_number": "9999019621",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 19,
+    "constituency_name": "SADAR BAZAR",
+    "mla_name": "Som Dutt",
+    "phone_number": "8459009003",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 20,
+    "constituency_name": "CHANDNI CHOWK",
+    "mla_name": "Punardeep Singh Sawhney",
+    "phone_number": "9310200000, 9891000006",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 21,
+    "constituency_name": "MATIA MAHAL",
+    "mla_name": "Aaley Mohammed Iqbal",
+    "phone_number": "9871463968, 9833333395",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 22,
+    "constituency_name": "BALLIMARAN",
+    "mla_name": "Imran Hussain",
+    "phone_number": "9870227700",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 23,
+    "constituency_name": "KAROL BAGH",
+    "mla_name": "Vishesh Ravi",
+    "phone_number": "9953758914, 9953438227",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 24,
+    "constituency_name": "PATEL NAGAR",
+    "mla_name": "Pravesh Ratn",
+    "phone_number": "9999989399",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 25,
+    "constituency_name": "MOTI NAGAR",
+    "mla_name": "Harish Khurana",
+    "phone_number": "9711489242, 7669225588",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 26,
+    "constituency_name": "MADIPUR",
+    "mla_name": "Kailash Gangwal",
+    "phone_number": "9999028799, 9958693102",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 27,
+    "constituency_name": "RAJOURI GARDEN",
+    "mla_name": "Manjinder Singh Sirsa",
+    "phone_number": "9810894333",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 28,
+    "constituency_name": "HARI NAGAR",
+    "mla_name": "Shyam Sharma",
+    "phone_number": "9810555056, 25491213, 28126454",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 29,
+    "constituency_name": "TILAK NAGAR",
+    "mla_name": "Jarnail Singh",
+    "phone_number": "9899954199",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 30,
+    "constituency_name": "JANAKPURI",
+    "mla_name": "Ashish Sood",
+    "phone_number": "9990770000",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 31,
+    "constituency_name": "VIKASPURI",
+    "mla_name": "Pankaj Kumar Singh",
+    "phone_number": "8130892121, 9911496084",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 32,
+    "constituency_name": "UTTAM NAGAR",
+    "mla_name": "Pawan Sharma",
+    "phone_number": "9810002399, 9810472399",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 33,
+    "constituency_name": "DWARKA",
+    "mla_name": "Parduymn Singh Rajput",
+    "phone_number": "9810295952",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 34,
+    "constituency_name": "MATIALA",
+    "mla_name": "Sandeep Sehrawat",
+    "phone_number": "9971311117, 8700641505",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 35,
+    "constituency_name": "NAJAFGARH",
+    "mla_name": "Neelam Pahalwan",
+    "phone_number": "8130892139",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 36,
+    "constituency_name": "BIJWASAN",
+    "mla_name": "Kailash Gahlot",
+    "phone_number": "9810073664, 26890668",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 37,
+    "constituency_name": "PALAM",
+    "mla_name": "Kuldeep Solanki",
+    "phone_number": "9811087998",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 38,
+    "constituency_name": "DELHI CANTT",
+    "mla_name": "Virender Singh Kadian",
+    "phone_number": "9958299122, 9871830836",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 39,
+    "constituency_name": "RAJINDER NAGAR",
+    "mla_name": "Umang Bajaj",
+    "phone_number": "8860022400",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 40,
+    "constituency_name": "NEW DELHI",
+    "mla_name": "Parvesh Sahib Singh",
+    "phone_number": "9910661000, 9811361000",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 41,
+    "constituency_name": "JANGPURA",
+    "mla_name": "Tarvinder Singh Marwah",
+    "phone_number": "9650253553, 9953259355",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 42,
+    "constituency_name": "KASTURBA NAGAR",
+    "mla_name": "Neeraj Basoya",
+    "phone_number": "9810067275",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 43,
+    "constituency_name": "MALVIYA NAGAR",
+    "mla_name": "Satish Upadhyay",
+    "phone_number": "9811047222, 8130892161",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 44,
+    "constituency_name": "R K PURAM",
+    "mla_name": "Anil Kumar Sharma",
+    "phone_number": "9811329999, 9871788444",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 45,
+    "constituency_name": "MEHRAULI",
+    "mla_name": "Gajender Singh Yadav",
+    "phone_number": "9868224494, 9582109999",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 46,
+    "constituency_name": "CHHATARPUR",
+    "mla_name": "Kartar Singh Tanwar",
+    "phone_number": "9810273095, 9910081288",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 47,
+    "constituency_name": "DEOLI",
+    "mla_name": "Prem Chauhan",
+    "phone_number": "9873065192, 9015398984",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 48,
+    "constituency_name": "AMBEDKAR NAGAR",
+    "mla_name": "Dr. Ajay Dutt",
+    "phone_number": "9953907523, 8587892926",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 49,
+    "constituency_name": "SANGAM VIHAR",
+    "mla_name": "Chandan Kumar Choudhary",
+    "phone_number": "9899594223",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 50,
+    "constituency_name": "GREATER KAILASH",
+    "mla_name": "Shikha Roy",
+    "phone_number": "9868542101",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 51,
+    "constituency_name": "KALKAJI",
+    "mla_name": "Atishi",
+    "phone_number": "8588833451",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 52,
+    "constituency_name": "TUGHLAKABAD",
+    "mla_name": "Sahi Ram",
+    "phone_number": "9910049797, 26811254",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 53,
+    "constituency_name": "BADARPUR",
+    "mla_name": "Ram Singh Netaji",
+    "phone_number": "9899250025, 9910250025",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 54,
+    "constituency_name": "OKHLA",
+    "mla_name": "Amanatullah Khan",
+    "phone_number": "9911999399, 9911999967",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 55,
+    "constituency_name": "TRILOKPURI",
+    "mla_name": "Ravi Kant",
+    "phone_number": "9560984899, 9811951405, 7503643036",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 56,
+    "constituency_name": "KONDLI",
+    "mla_name": "Kuldeep Kumar",
+    "phone_number": "8447842764, 8810390057",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 57,
+    "constituency_name": "PATPARGANJ",
+    "mla_name": "Ravinder Singh Negi",
+    "phone_number": "9891670998, 8588078760",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 58,
+    "constituency_name": "LAXMI NAGAR",
+    "mla_name": "Abhay Kumar Verma",
+    "phone_number": "9810100963, 9818667963",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 59,
+    "constituency_name": "VISHWAS NAGAR",
+    "mla_name": "Om Prakash Sharma",
+    "phone_number": "9810006053",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 60,
+    "constituency_name": "KRISHNA NAGAR",
+    "mla_name": "Dr. Anil Goyal",
+    "phone_number": "9811101454, 0113502120",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 61,
+    "constituency_name": "GANDHI NAGAR",
+    "mla_name": "Arvinder Singh Lovely",
+    "phone_number": "9910571515, 9811221113",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 62,
+    "constituency_name": "SHAHDARA",
+    "mla_name": "Sanjay Goyal",
+    "phone_number": "9871292069, 8595187287",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 63,
+    "constituency_name": "SEEMA PURI",
+    "mla_name": "Veer Singh Dhingan",
+    "phone_number": "9971252323, 9971924070",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 64,
+    "constituency_name": "ROHTAS NAGAR",
+    "mla_name": "Jitender Mahajan",
+    "phone_number": "9711202083",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 65,
+    "constituency_name": "SEELAMPUR",
+    "mla_name": "Chaudhary Zubair Ahmad",
+    "phone_number": "9717763399",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 66,
+    "constituency_name": "GHONDA",
+    "mla_name": "Ajay Kumar Mahawar",
+    "phone_number": "8586002700, 9818383846",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 67,
+    "constituency_name": "BABARPUR",
+    "mla_name": "Gopal Rai",
+    "phone_number": "9871215875",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 68,
+    "constituency_name": "GOKALPUR",
+    "mla_name": "Surendra Kumar",
+    "phone_number": "9310001919, 9212444399",
+    "party": "AAP"
+  },
+  {
+    "ac_no": 69,
+    "constituency_name": "MUSTAFABAD",
+    "mla_name": "Mohan Singh Bisht",
+    "phone_number": "9871821515, 7678568961",
+    "party": "BJP"
+  },
+  {
+    "ac_no": 70,
+    "constituency_name": "KARAWAL NAGAR",
+    "mla_name": "Kapil Mishra",
+    "phone_number": "9818066041",
+    "party": "BJP"
+  }
+]

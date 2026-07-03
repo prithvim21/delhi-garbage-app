@@ -1,0 +1,2243 @@
+[
+  {
+    "ward_no": 1,
+    "ward_name": "NARELA",
+    "councillor_name": "Ms Sweta Khatri",
+    "phone_numbers": "8860000233, 9643959457, 9990030098",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 2,
+    "ward_name": "BANKNER",
+    "councillor_name": "Sh. Dinesh Kumar",
+    "phone_numbers": "9971413816, 9868714898",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 3,
+    "ward_name": "HOLAMBI KALAN",
+    "councillor_name": "Ms. Neha",
+    "phone_numbers": "8860989532",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 4,
+    "ward_name": "ALIPUR",
+    "councillor_name": "Sh. Yogesh",
+    "phone_numbers": "9818163809",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 5,
+    "ward_name": "BAKHTAWARPUR",
+    "councillor_name": "Ms. Janta Devi",
+    "phone_numbers": "8920713700, 9268053204",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 6,
+    "ward_name": "BURARI",
+    "councillor_name": "Sh. Anil Kumar Tyagi",
+    "phone_numbers": "9891081418",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 7,
+    "ward_name": "KADIPUR",
+    "councillor_name": "Ms. Munesh Devi",
+    "phone_numbers": "7988080471",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 8,
+    "ward_name": "MUKUNDPUR",
+    "councillor_name": "Sh. Gulab Singh",
+    "phone_numbers": "8130371399",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 9,
+    "ward_name": "SANT NAGAR",
+    "councillor_name": "Ms. Rubi",
+    "phone_numbers": "8010970710, 9958965835",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 10,
+    "ward_name": "JHARODA",
+    "councillor_name": "Sh. Gagan Chaudhry",
+    "phone_numbers": "8802140005",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 11,
+    "ward_name": "TIMARPUR",
+    "councillor_name": "Ms. Promila Gupta",
+    "phone_numbers": "8588833502",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 12,
+    "ward_name": "MALKA GANJ",
+    "councillor_name": "Ms. Rekha",
+    "phone_numbers": "9999808344",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 13,
+    "ward_name": "MUKHERJEE NAGAR",
+    "councillor_name": "Sh. Raja Iqbal Singh",
+    "phone_numbers": "9899547666",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 14,
+    "ward_name": "DHIRPUR",
+    "councillor_name": "Ms. Neha Aggarwal",
+    "phone_numbers": "9350331500",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 15,
+    "ward_name": "ADARSH NAGAR",
+    "councillor_name": "Sh. Mukesh Kr Goel",
+    "phone_numbers": "9811171272",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Formed Indraprastha Vikas Party (May 2025); IVP Leader of House in MCD"
+  },
+  {
+    "ward_no": 16,
+    "ward_name": "AZADPUR",
+    "councillor_name": "Ms. Suman Kumari",
+    "phone_numbers": "9810963303",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 17,
+    "ward_name": "BHALSWA",
+    "councillor_name": "Sh. Ajeet Singh Yadav",
+    "phone_numbers": "8130892019",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 18,
+    "ward_name": "JAHANGIR PURI",
+    "councillor_name": "Ms. Timsy Sharma",
+    "phone_numbers": "9810756255",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 19,
+    "ward_name": "SARUP NAGAR",
+    "councillor_name": "Sh. Jogender Singh",
+    "phone_numbers": "9868897842",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 20,
+    "ward_name": "SAMAYPUR BADLI",
+    "councillor_name": "Ms. Gayatri Yadav",
+    "phone_numbers": "9811195222",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 21,
+    "ward_name": "ROHINI-A",
+    "councillor_name": "Sh. Pardeep Mittal",
+    "phone_numbers": "9718318342",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 22,
+    "ward_name": "ROHINI-B",
+    "councillor_name": "Ms. Suman Anil Rana",
+    "phone_numbers": "9811727271",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 2025)"
+  },
+  {
+    "ward_no": 23,
+    "ward_name": "RITHALA",
+    "councillor_name": "Sh. Narender Kumar Singh",
+    "phone_numbers": "9312435085",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 24,
+    "ward_name": "VIJAY VIHAR",
+    "councillor_name": "Ms. Pushpa Surender Solanki",
+    "phone_numbers": "9268150323",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 25,
+    "ward_name": "BUDH VIHAR",
+    "councillor_name": "Sh. Amrit Jain",
+    "phone_numbers": "9999162513, 9999162508",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 26,
+    "ward_name": "POOTH KALAN",
+    "councillor_name": "Ms. Ritu",
+    "phone_numbers": "9654964968",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 27,
+    "ward_name": "BEGUMPUR",
+    "councillor_name": "Sh. Jai Bhagwan Yadav",
+    "phone_numbers": "8130892027",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 28,
+    "ward_name": "SHAHBAD DAIRY",
+    "councillor_name": "Sh. Ram Chander",
+    "phone_numbers": "7042635245",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Aug 2025 (Business Standard, Aug 25 2024)"
+  },
+  {
+    "ward_no": 29,
+    "ward_name": "POOTH KHURD",
+    "councillor_name": "Ms. Anju Devi",
+    "phone_numbers": "9212719727",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 30,
+    "ward_name": "BAWANA",
+    "councillor_name": "Sh. Pawan Kumar",
+    "phone_numbers": "9891623131",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Aug 2024 (Business Standard, Aug 25 2024)"
+  },
+  {
+    "ward_no": 31,
+    "ward_name": "NANGAL THAKRAN",
+    "councillor_name": "Ms. Babita",
+    "phone_numbers": "9968441499",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 32,
+    "ward_name": "KANJHAWALA",
+    "councillor_name": "Sh. Sandeep",
+    "phone_numbers": "9999438148",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 33,
+    "ward_name": "RANI KHERA",
+    "councillor_name": "Ms. Manisha Jasbir Karala",
+    "phone_numbers": "8076488851",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 34,
+    "ward_name": "NANGLOI",
+    "councillor_name": "Ms. Hemlata",
+    "phone_numbers": "9999196798",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 35,
+    "ward_name": "MUNDKA",
+    "councillor_name": "Sh. Gajender Singh Daral",
+    "phone_numbers": "9818382189",
+    "elected_party_2022": "IND",
+    "current_party": "IND",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 36,
+    "ward_name": "NILOTHI",
+    "councillor_name": "Ms. Babina Shokeen",
+    "phone_numbers": "9899604304",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 37,
+    "ward_name": "KIRARI",
+    "councillor_name": "Sh. Ramesh Chand",
+    "phone_numbers": "9210568982",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 38,
+    "ward_name": "PREM NAGAR",
+    "councillor_name": "Ms. Neela Kumari",
+    "phone_numbers": "9990514887",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 39,
+    "ward_name": "MUBARIKPUR",
+    "councillor_name": "Sh. Rajesh Kumar Gupta",
+    "phone_numbers": "9212007828",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 40,
+    "ward_name": "NITHARI",
+    "councillor_name": "Ms. Mamta Gupta",
+    "phone_numbers": "9810428788",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 41,
+    "ward_name": "AMAN VIHAR",
+    "councillor_name": "Sh. Ravinder Bhardwaj",
+    "phone_numbers": "9911355129",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 42,
+    "ward_name": "MANGOL PURI",
+    "councillor_name": "Sh. Rajesh Kumar",
+    "phone_numbers": "9899664423",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 43,
+    "ward_name": "SULTANPURI-A",
+    "councillor_name": "Ms. Bobi (Bobby Kinnar)",
+    "phone_numbers": "8800589315",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 21 2025, ETV Bharat)"
+  },
+  {
+    "ward_no": 44,
+    "ward_name": "SULTANPURI-B",
+    "councillor_name": "Sh. Daulat",
+    "phone_numbers": "9266723372, 9213107072",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 45,
+    "ward_name": "JAWALAPURI",
+    "councillor_name": "Ms. Santosh Devi",
+    "phone_numbers": "9212265752",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 46,
+    "ward_name": "NANGLOI JAT",
+    "councillor_name": "Ms. Poonam Saini",
+    "phone_numbers": "9818430155, 9213382730",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 47,
+    "ward_name": "NIHAL VIHAR",
+    "councillor_name": "Sh. Mandeep Singh",
+    "phone_numbers": "9958722777",
+    "elected_party_2022": "INC",
+    "current_party": "INC",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 48,
+    "ward_name": "GURU HARKISHAN NAGAR",
+    "councillor_name": "Ms. Monika Goyal",
+    "phone_numbers": "9210067640",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 49,
+    "ward_name": "MANGOLPURI-A",
+    "councillor_name": "Sh. Dharam Rakshak",
+    "phone_numbers": "9871461714",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 50,
+    "ward_name": "MANGOLPURI-B",
+    "councillor_name": "Ms. Suman",
+    "phone_numbers": "9958716194",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 51,
+    "ward_name": "ROHINI-C",
+    "councillor_name": "Sh. Dharambir Sharma",
+    "phone_numbers": "9873735557",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 52,
+    "ward_name": "ROHINI-F",
+    "councillor_name": "Ms. Ritu Goel",
+    "phone_numbers": "9818163333",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 53,
+    "ward_name": "ROHINI-E",
+    "councillor_name": "Sh. Pravesh Wahi",
+    "phone_numbers": "8130892021",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 54,
+    "ward_name": "ROHINI-D",
+    "councillor_name": "Ms. Smita Kaushik",
+    "phone_numbers": "9818194007",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 55,
+    "ward_name": "SHALIMAR BAGH-A",
+    "councillor_name": "Sh. Jalaj Kumar",
+    "phone_numbers": "7838386004",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 56,
+    "ward_name": "SHALIMAR BAGH-B",
+    "councillor_name": "Ms. Rekha Gupta",
+    "phone_numbers": "9130892054",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Rekha Gupta elected MLA/CM; bypoll Dec 2025 won by BJP's Anita Jain"
+  },
+  {
+    "ward_no": 57,
+    "ward_name": "PITAM PURA",
+    "councillor_name": "Sh. Amit Nagpal",
+    "phone_numbers": "9811994600",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 58,
+    "ward_name": "SARASWATI VIHAR",
+    "councillor_name": "Ms. Shikha Bhardwaj",
+    "phone_numbers": "9810061045",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 59,
+    "ward_name": "PASCHIM VIHAR",
+    "councillor_name": "Sh. Vineet Vohra",
+    "phone_numbers": "9811405859",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 60,
+    "ward_name": "RANI BAGH",
+    "councillor_name": "Ms. Jyoti Aggarwal",
+    "phone_numbers": "9315849573",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 61,
+    "ward_name": "KOHAT ENCLAVE",
+    "councillor_name": "Sh. Ajay Ravi Hans",
+    "phone_numbers": "8510000329",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 62,
+    "ward_name": "SHAKUR PUR",
+    "councillor_name": "Sh. Kishan Lal",
+    "phone_numbers": "8130892064, 9211491020",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 63,
+    "ward_name": "TRI NAGAR",
+    "councillor_name": "Ms. Meenu Goel",
+    "phone_numbers": "9311164481",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 64,
+    "ward_name": "KESHAV PURAM",
+    "councillor_name": "Sh. Yogesh Verma",
+    "phone_numbers": "9810057219",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 65,
+    "ward_name": "ASHOK VIHAR",
+    "councillor_name": "Ms. Poonam Sharma",
+    "phone_numbers": "8888886537",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Bypoll Dec 2025; BJP retained"
+  },
+  {
+    "ward_no": 66,
+    "ward_name": "WAZIRPUR",
+    "councillor_name": "Ms. Chitra Vidyarthi",
+    "phone_numbers": "8076775472",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 67,
+    "ward_name": "SANGAM PARK",
+    "councillor_name": "Sh. Sushil",
+    "phone_numbers": "9999499880",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 68,
+    "ward_name": "MODEL TOWN",
+    "councillor_name": "Sh. Vikesh Sethi",
+    "phone_numbers": "9810234074",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 69,
+    "ward_name": "KAMLA NAGAR",
+    "councillor_name": "Ms. Renu Aggarwal",
+    "phone_numbers": "9871862861",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 70,
+    "ward_name": "SHASTRI NAGAR",
+    "councillor_name": "Sh. Manoj Kumar Jindal",
+    "phone_numbers": "9811659740",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 71,
+    "ward_name": "KISHAN GANJ",
+    "councillor_name": "Ms. Pooja",
+    "phone_numbers": "8929797872",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 72,
+    "ward_name": "SADAR BAZAR",
+    "councillor_name": "Ms. Usha Sharma",
+    "phone_numbers": "9868046079",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 2025)"
+  },
+  {
+    "ward_no": 73,
+    "ward_name": "CIVIL LINES",
+    "councillor_name": "Sh. Vikas",
+    "phone_numbers": "9990115555",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 74,
+    "ward_name": "CHANDNI CHOWK",
+    "councillor_name": "Sh. Punardeep Singh Sawhney",
+    "phone_numbers": "9310200000",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 75,
+    "ward_name": "JAMA MASJID",
+    "councillor_name": "Ms. Sultana Abad",
+    "phone_numbers": "9013492786",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 76,
+    "ward_name": "CHANDANI MAHAL",
+    "councillor_name": "Sh. Aaley Mohammed Iqbal",
+    "phone_numbers": "9871463968",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP (MLA)",
+    "notes_on_party_change": "Won Matia Mahal MLA seat Feb 2025; seat won by AIFB in Dec 2025 bypoll"
+  },
+  {
+    "ward_no": 77,
+    "ward_name": "DELHI GATE",
+    "councillor_name": "Ms. Kiran Bala",
+    "phone_numbers": "9891028498, 8800925835",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 78,
+    "ward_name": "BAZAR SITA RAM",
+    "councillor_name": "Ms. Rafia Mahir",
+    "phone_numbers": "9654508941",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 79,
+    "ward_name": "BALLIMARAN",
+    "councillor_name": "Sh. Mohd Sadiq",
+    "phone_numbers": "9810591261",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 80,
+    "ward_name": "RAM NAGAR",
+    "councillor_name": "Sh. Kamal Bagri",
+    "phone_numbers": "9999963380",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 81,
+    "ward_name": "QURAISH NAGAR",
+    "councillor_name": "Ms. Shamim Bano",
+    "phone_numbers": "9818499996",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 82,
+    "ward_name": "PAHAR GANJ",
+    "councillor_name": "Sh. Manish Chadda",
+    "phone_numbers": "9212326256",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 83,
+    "ward_name": "KAROL BAGH",
+    "councillor_name": "Ms. Urmila Devi",
+    "phone_numbers": "9810471797",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 84,
+    "ward_name": "DEV NAGAR",
+    "councillor_name": "Sh. Mahesh Kumar",
+    "phone_numbers": "9250705050",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 85,
+    "ward_name": "WEST PATEL NAGAR",
+    "councillor_name": "Ms. Kavita Chauhan",
+    "phone_numbers": "9711021035",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 86,
+    "ward_name": "EAST PATEL NAGAR",
+    "councillor_name": "Ms. Shelly Oberoi",
+    "phone_numbers": "7838273721",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 87,
+    "ward_name": "RANJEET NAGAR",
+    "councillor_name": "Sh. Ankush Narang",
+    "phone_numbers": "8010020102",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 88,
+    "ward_name": "BALJEET NAGAR",
+    "councillor_name": "Ms. Runakshi Sharma",
+    "phone_numbers": "9599744509",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 2025)"
+  },
+  {
+    "ward_no": 89,
+    "ward_name": "KARAM PURA",
+    "councillor_name": "Sh. Rakesh Joshi",
+    "phone_numbers": "9911693100",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 90,
+    "ward_name": "MOTI NAGAR",
+    "councillor_name": "Ms. Alka Dhingra",
+    "phone_numbers": "9910271871",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 91,
+    "ward_name": "RAMESH NAGAR",
+    "councillor_name": "Sh. Puneet Rai",
+    "phone_numbers": "9811669992",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 92,
+    "ward_name": "PUNJABI BAGH",
+    "councillor_name": "Ms. Suman Tyagi",
+    "phone_numbers": "8130892101",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 93,
+    "ward_name": "MADIPUR",
+    "councillor_name": "Sh. Sahil Gangwal",
+    "phone_numbers": "9911123418",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 94,
+    "ward_name": "RAGHUBIR NAGAR",
+    "councillor_name": "Ms. Urmila Gangwal",
+    "phone_numbers": "9999028799",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 95,
+    "ward_name": "VISHNU GARDEN",
+    "councillor_name": "Ms. Meenakshi Chandela",
+    "phone_numbers": "9810336047",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 96,
+    "ward_name": "RAJOURI GARDEN",
+    "councillor_name": "Ms. Shashi Talwar",
+    "phone_numbers": "9810841023",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 97,
+    "ward_name": "CHAUKHANDI NAGAR",
+    "councillor_name": "Sh. Sunil Kumar Chadha",
+    "phone_numbers": "7290033306, 9599301434",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 98,
+    "ward_name": "SUBHASH NAGAR",
+    "councillor_name": "Ms. Manju Setia",
+    "phone_numbers": "9899292172",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 99,
+    "ward_name": "HARI NAGAR",
+    "councillor_name": "Sh. Rajesh Kumar Ladi",
+    "phone_numbers": "9818887622",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 2025)"
+  },
+  {
+    "ward_no": 100,
+    "ward_name": "FATEH NAGAR",
+    "councillor_name": "Ms. Raminder Kaur",
+    "phone_numbers": "9810247073",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 101,
+    "ward_name": "TILAK NAGAR",
+    "councillor_name": "Sh. Ashok Kumar Mannu",
+    "phone_numbers": "9013000908",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 102,
+    "ward_name": "KHYALA",
+    "councillor_name": "Ms. Shilpa Kaur",
+    "phone_numbers": "8510017475",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 103,
+    "ward_name": "KESHOPUR",
+    "councillor_name": "Sh. Harish Oberoi",
+    "phone_numbers": "9810070555",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 104,
+    "ward_name": "JANAK PURI SOUTH",
+    "councillor_name": "Ms. Dimple Ahuja",
+    "phone_numbers": "9810222210",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 105,
+    "ward_name": "MAHAVEER ENCLAVE",
+    "councillor_name": "Sh. Parveen Kumar",
+    "phone_numbers": "9312580847",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 106,
+    "ward_name": "JANAK PURI WEST",
+    "councillor_name": "Ms. Urmila Chawla",
+    "phone_numbers": "9971562701",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 107,
+    "ward_name": "VIKAS PURI",
+    "councillor_name": "Sh. Sahib Kumar",
+    "phone_numbers": "9810648124",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 2025)"
+  },
+  {
+    "ward_no": 108,
+    "ward_name": "HASTSAL",
+    "councillor_name": "Ms. Rakhi Yadav",
+    "phone_numbers": "9990210200",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 2025)"
+  },
+  {
+    "ward_no": 109,
+    "ward_name": "VIKAS NAGAR",
+    "councillor_name": "Sh. Ashok Pandey",
+    "phone_numbers": "9312243824",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 2025); confirmed by National Herald"
+  },
+  {
+    "ward_no": 110,
+    "ward_name": "KUNWAR SINGH, NAGAR",
+    "councillor_name": "Ms. Raj Bala",
+    "phone_numbers": "8851463030",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 111,
+    "ward_name": "BAPROLA",
+    "councillor_name": "Sh. Ravinder",
+    "phone_numbers": "9910361988",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 112,
+    "ward_name": "SAINIK ENCLAVE",
+    "councillor_name": "Ms. Nirmala Kumari",
+    "phone_numbers": "8802397577",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 113,
+    "ward_name": "MOHAN GARDEN",
+    "councillor_name": "Sh. Surender Kaushik",
+    "phone_numbers": "9717233788",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 114,
+    "ward_name": "NAWADA",
+    "councillor_name": "Ms. Nirmla Devi",
+    "phone_numbers": "9654244595",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 115,
+    "ward_name": "UTTAM NAGAR",
+    "councillor_name": "Sh. Deepak Vohra",
+    "phone_numbers": "9212587838",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 116,
+    "ward_name": "BINDA PUR",
+    "councillor_name": "Ms. Krishna Devi Raghav",
+    "phone_numbers": "9211111625",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 117,
+    "ward_name": "DABRI",
+    "councillor_name": "Ms. Tilottma Choudhary",
+    "phone_numbers": "8130892129",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 118,
+    "ward_name": "SAGARPUR",
+    "councillor_name": "Ms. Simmi Yadav",
+    "phone_numbers": "9643898038",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 119,
+    "ward_name": "MANGLAPURI",
+    "councillor_name": "Sh. Narender Kumar",
+    "phone_numbers": "9871668490",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 121,
+    "ward_name": "DWARKA-A",
+    "councillor_name": "Sh. Ram Niwas",
+    "phone_numbers": "9999176011",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 122,
+    "ward_name": "MATIALA",
+    "councillor_name": "Ms. Anuradha Sharma",
+    "phone_numbers": "9250096510",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 123,
+    "ward_name": "KAKROLA",
+    "councillor_name": "Sh. Sudesh Kumar",
+    "phone_numbers": "9818902432",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 124,
+    "ward_name": "NANGLI SAKRAWATI",
+    "councillor_name": "Ms. Savita",
+    "phone_numbers": "9811126282",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 125,
+    "ward_name": "CHHAWALA",
+    "councillor_name": "Sh. Shashi Yadav",
+    "phone_numbers": "9582049912",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 126,
+    "ward_name": "ISAPUR",
+    "councillor_name": "Ms. Meena Devi",
+    "phone_numbers": "9911334000",
+    "elected_party_2022": "IND",
+    "current_party": "IND",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 127,
+    "ward_name": "NAJAFGARH",
+    "councillor_name": "Sh. Amit Kharkhari",
+    "phone_numbers": "9811974817",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 128,
+    "ward_name": "DICHAON KALAN",
+    "councillor_name": "Ms. Neelam",
+    "phone_numbers": "8130892139",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Bypoll Dec 2025; BJP retained"
+  },
+  {
+    "ward_no": 129,
+    "ward_name": "ROSHAN PURA",
+    "councillor_name": "Sh. Devender",
+    "phone_numbers": "9212251194",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 130,
+    "ward_name": "DWARKA-C",
+    "councillor_name": "Ms. Sunita",
+    "phone_numbers": "9911411100",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 131,
+    "ward_name": "BIJWASAN",
+    "councillor_name": "Sh. Jaivir Singh Rana",
+    "phone_numbers": "9811558200",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 132,
+    "ward_name": "KAPASHERA",
+    "councillor_name": "Ms. Aarti Yadav",
+    "phone_numbers": "9999440241",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 133,
+    "ward_name": "MAHIPALPUR",
+    "councillor_name": "Sh. Inderjeet Sehrawat",
+    "phone_numbers": "9811010771",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 134,
+    "ward_name": "RAJ NAGAR",
+    "councillor_name": "Ms. Poonam Bhardwaj",
+    "phone_numbers": "9599974950",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 135,
+    "ward_name": "PALAM",
+    "councillor_name": "Ms. Seema Pandit",
+    "phone_numbers": "8130892145",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 136,
+    "ward_name": "MADHU VIHAR",
+    "councillor_name": "Sh. Sushma Rathee",
+    "phone_numbers": "8130892148",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 137,
+    "ward_name": "MAHAVIR ENCLAVE",
+    "councillor_name": "Sh. Ajay Kumar Rai",
+    "phone_numbers": "9354361585",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 138,
+    "ward_name": "SADH NAGAR",
+    "councillor_name": "Ms. Inder Kaur",
+    "phone_numbers": "9891899195",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 139,
+    "ward_name": "NARAINA",
+    "councillor_name": "Sh. Umang Bajaj",
+    "phone_numbers": "8860022400",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": "Bypoll Dec 2025; AAP retained"
+  },
+  {
+    "ward_no": 140,
+    "ward_name": "INDER PURI",
+    "councillor_name": "Ms. Jyoti Gautam",
+    "phone_numbers": "9910875106",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 141,
+    "ward_name": "RAJINDER NAGAR",
+    "councillor_name": "Ms. Arti Chawla",
+    "phone_numbers": "9810756674",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 142,
+    "ward_name": "DARYAGANJ",
+    "councillor_name": "Ms. Sarika Chaudhary",
+    "phone_numbers": "8800330205",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 143,
+    "ward_name": "SIDHARTHA NAGAR",
+    "councillor_name": "Ms. Sonali",
+    "phone_numbers": "9650722656",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 144,
+    "ward_name": "LAJPAT NAGAR",
+    "councillor_name": "Sh. Arjun Pal Singh Marwah",
+    "phone_numbers": "8860072492",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 145,
+    "ward_name": "ANDREWS GANJ",
+    "councillor_name": "Ms. Anita Baisoya",
+    "phone_numbers": "9871347717",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Feb 15 2025 (Tribune, India TV News)"
+  },
+  {
+    "ward_no": 146,
+    "ward_name": "AMAR COLONY",
+    "councillor_name": "Sh. Sharad Kapoor",
+    "phone_numbers": "9910761888",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 147,
+    "ward_name": "KOTLA MUBARAKPUR",
+    "councillor_name": "Ms. Kusum Lata",
+    "phone_numbers": "8130892158",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 148,
+    "ward_name": "HAUJ KHAS",
+    "councillor_name": "Sh. Kamal Bhardwaj",
+    "phone_numbers": "9911135588",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 149,
+    "ward_name": "MALVIYA NAGAR",
+    "councillor_name": "Ms. Leena Kumar",
+    "phone_numbers": "9311103005",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 150,
+    "ward_name": "GREEN PARK",
+    "councillor_name": "Ms. Sarita Phogaat",
+    "phone_numbers": "9811629128",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Sep 25 2024 (PTI/The Federal)"
+  },
+  {
+    "ward_no": 151,
+    "ward_name": "MUNIRKA",
+    "councillor_name": "Ms. Raj Bala Tokas",
+    "phone_numbers": "9711779705",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 152,
+    "ward_name": "R.K. PURAM",
+    "councillor_name": "Sh. Dharamvir Singh",
+    "phone_numbers": "8130892167",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Feb 15 2025 (Tribune)"
+  },
+  {
+    "ward_no": 153,
+    "ward_name": "VASANT VIHAR",
+    "councillor_name": "Ms. Himani Jain",
+    "phone_numbers": "8595555792",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 2025)"
+  },
+  {
+    "ward_no": 154,
+    "ward_name": "LADO SARAI",
+    "councillor_name": "Sh. Rajeev Sansanwal",
+    "phone_numbers": "9971388577",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 155,
+    "ward_name": "MEHRAULI",
+    "councillor_name": "Ms. Rekha Mahender Chaudhary",
+    "phone_numbers": "9958085131",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 156,
+    "ward_name": "VASANT KUNJ",
+    "councillor_name": "Sh. Jag Mohan Mehlawat",
+    "phone_numbers": "9811943033",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 157,
+    "ward_name": "AYA NAGAR",
+    "councillor_name": "Ms. Ved Pal Sheetal Chaudhary",
+    "phone_numbers": "9811444883",
+    "elected_party_2022": "INC",
+    "current_party": "INC",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 158,
+    "ward_name": "BHATI",
+    "councillor_name": "Sh. Sunder Singh",
+    "phone_numbers": "9810319538",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 159,
+    "ward_name": "CHHATARPUR",
+    "councillor_name": "Ms. Pinky Tyagi",
+    "phone_numbers": "9560913459",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 160,
+    "ward_name": "SAID- UL-AJAIB",
+    "councillor_name": "Sh. Umed Singh",
+    "phone_numbers": "9953115555",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 161,
+    "ward_name": "DEOL",
+    "councillor_name": "Ms. Anita",
+    "phone_numbers": "8368869514",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 162,
+    "ward_name": "TIGRI",
+    "councillor_name": "Ms. Jyoti Kohli",
+    "phone_numbers": "8860367149",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 163,
+    "ward_name": "SANGAM VIHAR-A",
+    "councillor_name": "Sh. Chandan Kumar Choudhary",
+    "phone_numbers": "9899594223",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Bypoll Dec 2025; AAP won (Dakshin Puri per report; check notes)"
+  },
+  {
+    "ward_no": 164,
+    "ward_name": "DAKSHIN PURI",
+    "councillor_name": "Sh. Prem Chauhan",
+    "phone_numbers": "9873065192",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": "Bypoll Dec 2025; AAP retained (AAP MLA Prem Chauhan's area)"
+  },
+  {
+    "ward_no": 165,
+    "ward_name": "MADANGIR",
+    "councillor_name": "Ms. Geeta",
+    "phone_numbers": "9560352608",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 166,
+    "ward_name": "PUSHP VIHAR",
+    "councillor_name": "Sh. Arun Navariya",
+    "phone_numbers": "9899454551",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 167,
+    "ward_name": "KHANPUR",
+    "councillor_name": "Ms. Mamta Yadav",
+    "phone_numbers": "9871815519",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 168,
+    "ward_name": "SANGAM VIHAR-C",
+    "councillor_name": "Sh. Pankaj Gupta",
+    "phone_numbers": "7838000031",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 169,
+    "ward_name": "SANGAM VIHAR-B",
+    "councillor_name": "Ms. Kajal Singh",
+    "phone_numbers": "7290033383",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 170,
+    "ward_name": "TUGHLAKABAD",
+    "councillor_name": "Sh. Bhagbir",
+    "phone_numbers": "9810262760",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 171,
+    "ward_name": "CHITARANJAN PARK",
+    "councillor_name": "Ms. Ashu Thakur",
+    "phone_numbers": "7838906643",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 172,
+    "ward_name": "CHIRAG DELHI",
+    "councillor_name": "Sh. Krishan Jakhar",
+    "phone_numbers": "9810804341",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 173,
+    "ward_name": "GREATER KAILASH",
+    "councillor_name": "Ms. Shikha Roy",
+    "phone_numbers": "9868542101",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Bypoll Dec 2025; BJP retained"
+  },
+  {
+    "ward_no": 174,
+    "ward_name": "SHRI NIWAS PURI",
+    "councillor_name": "Sh. Rajpal Singh",
+    "phone_numbers": "9811128707",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 175,
+    "ward_name": "KALKA JI",
+    "councillor_name": "Ms. Yogita Singh",
+    "phone_numbers": "9654911069",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 176,
+    "ward_name": "GOVIND PURI",
+    "councillor_name": "Sh. Chander Prakash",
+    "phone_numbers": "9953540035",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 177,
+    "ward_name": "HARKESH NAGAR",
+    "councillor_name": "Ms. Mamta",
+    "phone_numbers": "8178262292",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Aug 25 2024 (Business Standard)"
+  },
+  {
+    "ward_no": 178,
+    "ward_name": "TUGHLAKABAD",
+    "councillor_name": "Ms. Sugandha",
+    "phone_numbers": "9818390005",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Aug 25 2024 (Business Standard)"
+  },
+  {
+    "ward_no": 179,
+    "ward_name": "PUL PEHLADPUR",
+    "councillor_name": "Sh. Rakesh Lohia",
+    "phone_numbers": "9953458080",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 180,
+    "ward_name": "BADARPUR",
+    "councillor_name": "Ms. Manju Devi",
+    "phone_numbers": "7303320376",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Aug 25 2024 (Business Standard)"
+  },
+  {
+    "ward_no": 181,
+    "ward_name": "MOLARBAND",
+    "councillor_name": "Sh. Hemchand Goel",
+    "phone_numbers": "9871823694",
+    "elected_party_2022": "BJP",
+    "current_party": "IVP",
+    "notes_on_party_change": "IVP president; led founding of Indraprastha Vikas Party (May 2025)"
+  },
+  {
+    "ward_no": 182,
+    "ward_name": "MEETHAPUR",
+    "councillor_name": "Ms. Guddi Devi",
+    "phone_numbers": "9810077455",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 183,
+    "ward_name": "HARI NAGAR EXTENSION",
+    "councillor_name": "Sh. Nikhil Chaprana",
+    "phone_numbers": "9210000001",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Feb 15 2025 (Tribune, India TV News)"
+  },
+  {
+    "ward_no": 184,
+    "ward_name": "JAITPUR",
+    "councillor_name": "Ms. Hema",
+    "phone_numbers": "8744000730",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 185,
+    "ward_name": "MADANPUR KHADAR EAST",
+    "councillor_name": "Sh. Praveen Kumar",
+    "phone_numbers": "8700501794",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Sep 25 2024 (PTI)"
+  },
+  {
+    "ward_no": 186,
+    "ward_name": "MADANPUR KHADAR WEST",
+    "councillor_name": "Sh. Braham Singh",
+    "phone_numbers": "9810028728",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 187,
+    "ward_name": "SARITA VIHAR",
+    "councillor_name": "Ms. Neetu",
+    "phone_numbers": "9999414002",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 188,
+    "ward_name": "ABUL FAZAL ENCLAVE",
+    "councillor_name": "Ms. Ariba Khan",
+    "phone_numbers": "9911988229",
+    "elected_party_2022": "INC",
+    "current_party": "INC",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 189,
+    "ward_name": "ZAKIR NAGAR",
+    "councillor_name": "Ms. Naziya Danish",
+    "phone_numbers": "8130892205",
+    "elected_party_2022": "INC",
+    "current_party": "INC",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 190,
+    "ward_name": "NEW ASHOK NAGAR",
+    "councillor_name": "Sh. Sanjeev kumar Singh",
+    "phone_numbers": "9650133199",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 191,
+    "ward_name": "MAYUR VIHAR PHASE-I",
+    "councillor_name": "Ms. Beena",
+    "phone_numbers": "9210591179",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 192,
+    "ward_name": "TRILOKPURI",
+    "councillor_name": "Sh. Vijay Kumar",
+    "phone_numbers": "9818663675",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 193,
+    "ward_name": "KONDLI",
+    "councillor_name": "Ms. Munesh",
+    "phone_numbers": "9990600018",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 194,
+    "ward_name": "GHAROLI",
+    "councillor_name": "Ms. Priyanka Gautam",
+    "phone_numbers": "8130892215",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 195,
+    "ward_name": "KALYANPURI",
+    "councillor_name": "Sh. Dhirender Kumar",
+    "phone_numbers": "9811211567",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 196,
+    "ward_name": "MAYUR VIHAR PHASE-II",
+    "councillor_name": "Sh. Devendra Kumar",
+    "phone_numbers": "9811930777",
+    "elected_party_2022": "AAP",
+    "current_party": "IVP",
+    "notes_on_party_change": "Joined Indraprastha Vikas Party (May 2025)"
+  },
+  {
+    "ward_no": 197,
+    "ward_name": "PATPAR GANJ",
+    "councillor_name": "Ms. Renu Chaudhary",
+    "phone_numbers": "9990570003",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 198,
+    "ward_name": "VINOD NAGAR",
+    "councillor_name": "Sh. Ravinder Singh Negi",
+    "phone_numbers": "9891670998",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Bypoll Dec 2025; BJP won West Vinod Nagar"
+  },
+  {
+    "ward_no": 199,
+    "ward_name": "MANDAWALI",
+    "councillor_name": "Ms. Shashi Chandna",
+    "phone_numbers": "7290014809",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 200,
+    "ward_name": "PANDAV NAGAR",
+    "councillor_name": "Sh. Yashpal Singh Kentura",
+    "phone_numbers": "9654854642",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 201,
+    "ward_name": "LALITA PARK",
+    "councillor_name": "Ms. Shweta Nigam",
+    "phone_numbers": "9953478387",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 202,
+    "ward_name": "SHAKARPUR",
+    "councillor_name": "Sh. Ram Kishor Sharma",
+    "phone_numbers": "9899929704",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 203,
+    "ward_name": "LAXMI NAGAR",
+    "councillor_name": "Ms. Alka Raghav",
+    "phone_numbers": "7838731132",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 204,
+    "ward_name": "PREET VIHAR",
+    "councillor_name": "Sh. Ramesh Kumar Garg",
+    "phone_numbers": "9810403200",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 205,
+    "ward_name": "I.P. EXTENSION",
+    "councillor_name": "Ms. Rachna",
+    "phone_numbers": "9911716772",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 206,
+    "ward_name": "ANAND VIHAR",
+    "councillor_name": "Ms. Monika Pant.",
+    "phone_numbers": "9810785077",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 207,
+    "ward_name": "VISHWAS NAGAR",
+    "councillor_name": "Ms. Jyoti Rani",
+    "phone_numbers": "9318360630",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 208,
+    "ward_name": "ANARKALI",
+    "councillor_name": "Ms. Meenakshi Sharma.",
+    "phone_numbers": "8920233994",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 209,
+    "ward_name": "JAGAT PURI",
+    "councillor_name": "Sh. Raju Sachdeva",
+    "phone_numbers": "9711751510",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 210,
+    "ward_name": "GEETA COLONY",
+    "councillor_name": "Ms. Neemaa Bhagat",
+    "phone_numbers": "7290014824",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 211,
+    "ward_name": "KRISHNA NAGAR",
+    "councillor_name": "Sh. Sandeep Kapoor.",
+    "phone_numbers": "9212137986",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 212,
+    "ward_name": "GANDHI NAGAR",
+    "councillor_name": "Ms. Priya Kamboj",
+    "phone_numbers": "9212719646",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 213,
+    "ward_name": "SHASTRI PARK",
+    "councillor_name": "Sh. Sameer Ahmad",
+    "phone_numbers": "9818035586",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 214,
+    "ward_name": "AZAD NAGAR",
+    "councillor_name": "Ms. Neelam Jeetu Choudhary.",
+    "phone_numbers": "9268297411",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 215,
+    "ward_name": "SHAHDARA",
+    "councillor_name": "Sh. Bharat Gautam",
+    "phone_numbers": "9350606485",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 216,
+    "ward_name": "JHILMIL",
+    "councillor_name": "Sh. Pankaj Luthra",
+    "phone_numbers": "9810122244",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 217,
+    "ward_name": "DILSHAD COLONY",
+    "councillor_name": "Ms. Preeti",
+    "phone_numbers": "9999433966",
+    "elected_party_2022": "AAP",
+    "current_party": "BJP",
+    "notes_on_party_change": "Joined BJP Sep 25 2024 (PTI/The Federal)"
+  },
+  {
+    "ward_no": 218,
+    "ward_name": "SUNDAR NAGRI",
+    "councillor_name": "Ms. Mohini Jeenwal",
+    "phone_numbers": "8826947947",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 219,
+    "ward_name": "DILSHAD GARDEN",
+    "councillor_name": "Sh. B S Panwar",
+    "phone_numbers": "7290014835",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 220,
+    "ward_name": "NAND NAGRI",
+    "councillor_name": "Sh. Ramesh Kumar Bisaiya",
+    "phone_numbers": "8130131321",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 221,
+    "ward_name": "ASHOK NAGAR",
+    "councillor_name": "Ms. Reena Maheshwari",
+    "phone_numbers": "7290014836",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 222,
+    "ward_name": "RAM NAGAR EAST",
+    "councillor_name": "Sh. Chander Prakash Sharma",
+    "phone_numbers": "9810227269",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 223,
+    "ward_name": "ROHTASH NAGAR",
+    "councillor_name": "Ms. Shivani Panchal",
+    "phone_numbers": "8826141616",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 224,
+    "ward_name": "WELCOME COLONY",
+    "councillor_name": "Sh. Ritesh Suji",
+    "phone_numbers": "9136136136",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 225,
+    "ward_name": "SEELAMPUR",
+    "councillor_name": "Ms. Shakila Begum",
+    "phone_numbers": "9717894239",
+    "elected_party_2022": "IND",
+    "current_party": "IND",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 226,
+    "ward_name": "GAUTAM PURI",
+    "councillor_name": "Ms. Satya Sharma",
+    "phone_numbers": "8130892251",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 227,
+    "ward_name": "CHAUHAN BANGER",
+    "councillor_name": "Ms. Shagufta Chaudhary",
+    "phone_numbers": "9899221394",
+    "elected_party_2022": "INC",
+    "current_party": "INC",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 228,
+    "ward_name": "MAUJPUR",
+    "councillor_name": "Sh. Anil Kumar Sharma",
+    "phone_numbers": "9811452414",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 229,
+    "ward_name": "BRAHAM PURI",
+    "councillor_name": "Ms. Chhaya Gaurav Sharma",
+    "phone_numbers": "9990776006",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 230,
+    "ward_name": "BHAJANPURA",
+    "councillor_name": "Ms. Rekha Rani",
+    "phone_numbers": "8130892253",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 231,
+    "ward_name": "GHONDA",
+    "councillor_name": "Ms. Preeti Gupta",
+    "phone_numbers": "8383963735",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 232,
+    "ward_name": "YAMUNA VIHAR",
+    "councillor_name": "Sh. Pramod Gupta",
+    "phone_numbers": "9811172929",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 233,
+    "ward_name": "SUBHASH MOHALLA",
+    "councillor_name": "Ms. Manisha Singh",
+    "phone_numbers": "9205943499",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 234,
+    "ward_name": "KABIR NAGAR",
+    "councillor_name": "Sh. Zarif",
+    "phone_numbers": "9958775460",
+    "elected_party_2022": "INC",
+    "current_party": "INC",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 235,
+    "ward_name": "GORAKH PARK",
+    "councillor_name": "Ms. Priyanka Saxena",
+    "phone_numbers": "8285364286",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 236,
+    "ward_name": "KARDAM PURI",
+    "councillor_name": "Sh. Mukesh Kumar Bansal",
+    "phone_numbers": "9810108367",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 237,
+    "ward_name": "HARSH VIHAR",
+    "councillor_name": "Ms. Poonam Nirmal",
+    "phone_numbers": "9911572465",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 238,
+    "ward_name": "SABOLI",
+    "councillor_name": "Sh. Jaswant Singh",
+    "phone_numbers": "9810877209",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 239,
+    "ward_name": "GOKALPURI",
+    "councillor_name": "Ms. Somwati Chaudhary",
+    "phone_numbers": "9711907631",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 240,
+    "ward_name": "JOHARIPUR",
+    "councillor_name": "Sh. Roshan Lal",
+    "phone_numbers": "9312289277",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 241,
+    "ward_name": "KARAWAL NAGAR EAST",
+    "councillor_name": "Ms. Shimla Devi",
+    "phone_numbers": "8178532226",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 242,
+    "ward_name": "DAYALPUR",
+    "councillor_name": "Sh. Puneet Sharma",
+    "phone_numbers": "9999940001",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 243,
+    "ward_name": "MUSTAFABAD",
+    "councillor_name": "Ms. Sabila Begum",
+    "phone_numbers": "9899881427",
+    "elected_party_2022": "INC",
+    "current_party": "INC",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 244,
+    "ward_name": "NEHRU VIHAR",
+    "councillor_name": "Sh. Arun Singh Bhati",
+    "phone_numbers": "9871909596",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 245,
+    "ward_name": "BRIJ PURI",
+    "councillor_name": "Ms. Nazia Khatoon",
+    "phone_numbers": "9999287520",
+    "elected_party_2022": "INC",
+    "current_party": "INC",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 246,
+    "ward_name": "SRI RAM COLONY",
+    "councillor_name": "Md. Aamil Malik",
+    "phone_numbers": "9811635442",
+    "elected_party_2022": "AAP",
+    "current_party": "AAP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 247,
+    "ward_name": "SADATPUR",
+    "councillor_name": "Ms. Neeta Bisht",
+    "phone_numbers": "7290014862",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 248,
+    "ward_name": "KARAWAL NAGAR",
+    "councillor_name": "Sh. Satypal Singh",
+    "phone_numbers": "9711101028",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 249,
+    "ward_name": "SONIA VIHAR",
+    "councillor_name": "Ms. Soni Pandey",
+    "phone_numbers": "9210105025",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  },
+  {
+    "ward_no": 250,
+    "ward_name": "SABAPUR",
+    "councillor_name": "Sh. Brijesh Singh",
+    "phone_numbers": "9013303093",
+    "elected_party_2022": "BJP",
+    "current_party": "BJP",
+    "notes_on_party_change": null
+  }
+]

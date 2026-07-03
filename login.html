@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Sign In — Delhi Garbage Map</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+    <header class="app-header">
+        <div class="brand">
+            <span class="logo">🗑️</span>
+            <span>Delhi Garbage Map</span>
+        </div>
+        <nav class="app-nav">
+            <a href="index.html">← Back to Map</a>
+        </nav>
+    </header>
+
+    <div class="login-container">
+        <div class="login-card">
+            <h1 class="login-title">Sign in</h1>
+            <p class="login-sub">Enter your email and we'll send you a sign-in link.</p>
+
+            <!-- Email entry -->
+            <div id="step-email">
+                <label class="field">
+                    <span>Email address</span>
+                    <input id="login-email" type="email" placeholder="you@example.com"
+                           autocomplete="email">
+                </label>
+                <div id="email-error" class="auth-error"></div>
+                <button class="btn auth-btn" id="send-otp-btn">Send Sign-in Link</button>
+            </div>
+
+            <!-- Confirmation message (shown after link is sent) -->
+            <div id="step-sent" style="display:none">
+                <p class="auth-info" id="sent-msg"></p>
+                <p class="login-sub" style="margin-bottom:16px">
+                    Click the link in that email to sign in. You can close this tab.
+                </p>
+                <button class="btn ghost auth-btn" id="back-btn">← Use a different email</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="auth.js"></script>
+    <script>
+        // Redirect straight to the map if already signed in.
+        Auth.isLoggedIn().then(function (loggedIn) {
+            if (loggedIn) window.location.replace('index.html');
+        });
+
+        document.getElementById('send-otp-btn').addEventListener('click', async function () {
+            var email = document.getElementById('login-email').value.trim();
+            var errEl = document.getElementById('email-error');
+            errEl.textContent = '';
+
+            if (!email) { errEl.textContent = 'Please enter your email address.'; return; }
+
+            var btn = this;
+            btn.disabled = true;
+            btn.textContent = 'Sending…';
+
+            try {
+                await Auth.sendOtp(email);
+                document.getElementById('sent-msg').textContent =
+                    'Sign-in link sent to ' + email;
+                document.getElementById('step-email').style.display = 'none';
+                document.getElementById('step-sent').style.display = 'block';
+            } catch (err) {
+                errEl.textContent = err.message || 'Failed to send link. Please try again.';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Send Sign-in Link';
+            }
+        });
+
+        document.getElementById('back-btn').addEventListener('click', function () {
+            document.getElementById('step-sent').style.display = 'none';
+            document.getElementById('step-email').style.display = 'block';
+        });
+
+        document.getElementById('login-email').addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') document.getElementById('send-otp-btn').click();
+        });
+    </script>
+</body>
+</html>

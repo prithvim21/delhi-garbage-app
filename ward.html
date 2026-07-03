@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Ward Details — Delhi Garbage Map</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body class="ward-page">
+    <header class="app-header">
+        <div class="brand">
+            <span class="logo">🗑️</span>
+            <span>Delhi Garbage Map</span>
+        </div>
+        <nav class="app-nav">
+            <a href="index.html">← Back to Map</a>
+            <div id="auth-nav"></div>
+        </nav>
+    </header>
+
+    <div class="ward-heading">
+        <h1 id="ward-title"></h1>
+        <div class="sub" id="ward-sub"></div>
+    </div>
+
+    <div class="ward-layout">
+        <div id="ward-map"></div>
+        <div class="bottom-drawer" id="rep-drawer">
+            <div class="drawer-handle" id="drawer-toggle">
+                <div class="handle-bar"></div>
+                <span class="drawer-peek-label">Ward Details</span>
+            </div>
+            <div id="representatives"></div>
+        </div>
+    </div>
+
+    <div class="complaint-drawer" id="complaint-drawer">
+        <div class="complaint-drawer-topbar">
+            <div class="handle-bar"></div>
+            <span class="drawer-peek-label">Complaint</span>
+            <button class="complaint-drawer-close" id="complaint-drawer-close" aria-label="Close">✕</button>
+        </div>
+        <div class="complaint-drawer-body" id="complaint-drawer-body"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="auth.js?v=2"></script>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="ward.js?v=2"></script>
+    <script src="complaint.js?v=2"></script>
+    <script>
+        (function () {
+            const toggle = document.getElementById('drawer-toggle');
+            const repDrawer = document.getElementById('rep-drawer');
+            const complaintDrawer = document.getElementById('complaint-drawer');
+            const complaintClose = document.getElementById('complaint-drawer-close');
+
+            if (toggle && repDrawer) {
+                toggle.addEventListener('click', () => {
+                    repDrawer.classList.toggle('drawer-open');
+                    complaintDrawer?.classList.remove('drawer-open');
+                });
+            }
+
+            if (complaintClose && complaintDrawer) {
+                complaintClose.addEventListener('click', () => complaintDrawer.classList.remove('drawer-open'));
+            }
+
+            // Map-tap-to-close is handled in ward.js via wardMap.on('click')
+            // to avoid the mobile phantom-click that would re-close the drawer immediately.
+        })();
+    </script>
+</body>
+</html>

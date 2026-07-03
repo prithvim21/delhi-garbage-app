@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Delhi Garbage Map</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <div class="brand">
+            <span class="logo">🗑️</span>
+            <span>Delhi Garbage Map</span>
+        </div>
+        <nav class="app-nav">
+            <a href="index.html" class="active">Map</a>
+            <a href="#" title="Coming soon">Report</a>
+            <a href="#" title="Coming soon">About</a>
+            <div id="auth-nav"></div>
+        </nav>
+    </header>
+
+    <main class="app-main">
+        <div id="map"></div>
+
+        <aside class="sidebar">
+            <div class="drawer-handle" id="drawer-toggle">
+                <div class="handle-bar"></div>
+                <span class="drawer-peek-label">Search &amp; Stats</span>
+            </div>
+            <div class="sidebar-scroll">
+                <div class="search-box">
+                    <input id="ward-search" type="text"
+                           placeholder="🔍  Search a ward or locality…"
+                           autocomplete="off">
+                    <div id="search-results" class="search-results"></div>
+                </div>
+
+                <button id="locate-btn" class="btn ghost locate-btn">
+                    📍 Use my current location
+                </button>
+
+                <section>
+                    <h2>Overview</h2>
+                    <div class="stat-grid">
+                        <div class="stat-card">
+                            <div class="stat-value accent" id="stat-total">—</div>
+                            <div class="stat-label">Total Complaints</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="stat-wards">—</div>
+                            <div class="stat-label">Wards Mapped</div>
+                        </div>
+                        <div class="stat-card full">
+                            <div class="stat-value" id="stat-hotspot">—</div>
+                            <div class="stat-label">Top Hotspot</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Complaint Heatmap</h2>
+                    <div class="legend">
+                        <div class="legend-row">
+                            <span class="legend-swatch" style="background:#f0506e"></span>
+                            Very high &nbsp;(30+)
+                        </div>
+                        <div class="legend-row">
+                            <span class="legend-swatch" style="background:#ff8c42"></span>
+                            High &nbsp;(21–30)
+                        </div>
+                        <div class="legend-row">
+                            <span class="legend-swatch" style="background:#ffd23f"></span>
+                            Moderate &nbsp;(11–20)
+                        </div>
+                        <div class="legend-row">
+                            <span class="legend-swatch" style="background:#4ade80"></span>
+                            Low &nbsp;(0–10)
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </aside>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="auth.js?v=2"></script>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+    <script src="complaint.js"></script>
+    <script>
+        (function () {
+            const toggle = document.getElementById('drawer-toggle');
+            const sidebar = document.querySelector('.sidebar');
+            if (!toggle || !sidebar) return;
+            toggle.addEventListener('click', () => sidebar.classList.toggle('drawer-open'));
+            document.getElementById('map').addEventListener('click', () => sidebar.classList.remove('drawer-open'));
+        })();
+    </script>
+</body>
+</html>
