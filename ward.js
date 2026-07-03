@@ -196,6 +196,23 @@ function openComplaintDrawer(c) {
     loadComplaintSocial(c);
 }
 
+function showLoginToast() {
+    const existing = document.getElementById('login-toast');
+    if (existing) existing.remove();
+
+    const toast = document.createElement('div');
+    toast.id = 'login-toast';
+    toast.className = 'login-toast';
+    toast.innerHTML = `Please <a href="login.html">log in</a> to interact with complaints.`;
+    document.body.appendChild(toast);
+
+    requestAnimationFrame(() => toast.classList.add('login-toast-visible'));
+    setTimeout(() => {
+        toast.classList.remove('login-toast-visible');
+        setTimeout(() => toast.remove(), 300);
+    }, 3000);
+}
+
 async function loadComplaintSocial(c) {
     const socialEl = document.getElementById('social-section');
     const commentsEl = document.getElementById('comments-section');
@@ -204,53 +221,45 @@ async function loadComplaintSocial(c) {
     const user = await Auth.getCurrentUser();
     const uid = user?.id ?? '';
 
-    let social;
+    let social = { confirm_count: 0, resolve_count: 0, user_confirmed: false, user_resolved: false, comments: [] };
     try {
         const r = await fetch(`/api/complaints/${c.complaint_id}/social${uid ? `?user_id=${uid}` : ''}`);
-        social = await r.json();
+        if (r.ok) social = await r.json();
     } catch {
-        socialEl.innerHTML = '';
-        return;
+        // network error — fall through with empty defaults so the UI still renders
     }
 
-    if (user) {
-        const confirmActive = social.user_confirmed ? 'btn-social-active' : '';
-        socialEl.innerHTML = `
-            <div class="social-actions">
-                <button class="btn-social confirm-btn ${confirmActive}" id="cd-confirm-btn">
-                    <span class="social-icon">👀</span>
-                    <span>Seen it</span>
-                    <span class="social-count" id="cd-confirm-count">${social.confirm_count ?? 0}</span>
-                </button>
-                ${social.user_resolved
-                    ? `<div class="btn-social resolve-done">
-                           <span class="social-icon">✓</span>
-                           <span>You marked resolved</span>
-                           <span class="social-count">${social.resolve_count ?? 0}/3</span>
-                       </div>`
-                    : `<button class="btn-social resolve-btn" id="cd-resolve-btn">
-                           <span class="social-icon">✓</span>
-                           <span>Mark Resolved</span>
-                           <span class="social-count" id="cd-resolve-count">${social.resolve_count ?? 0}/3</span>
-                       </button>`}
-            </div>
-        `;
-        document.getElementById('cd-confirm-btn')?.addEventListener('click', () => handleConfirm(c));
-        document.getElementById('cd-resolve-btn')?.addEventListener('click', () => handleResolve(c));
-    } else {
-        socialEl.innerHTML = `
-            <div class="social-counts-readonly">
-                <span class="social-count-chip">👀 ${social.confirm_count ?? 0} confirmed</span>
-                <span class="social-count-chip">✓ ${social.resolve_count ?? 0}/3 resolved</span>
-                <a href="login.html" class="social-login-hint">Login to interact</a>
-            </div>
-        `;
-    }
+    const confirmActive = social.user_confirmed ? 'btn-social-active' : '';
+    socialEl.innerHTML = `
+        <div class="social-actions">
+            <button class="btn-social confirm-btn ${confirmActive}" id="cd-confirm-btn">
+                <span class="social-icon">👀</span>
+                <span>Seen it</span>
+                <span class="social-count" id="cd-confirm-count">${social.confirm_count ?? 0}</span>
+            </button>
+            ${social.user_resolved
+                ? `<div class="btn-social resolve-done">
+                       <span class="social-icon">✓</span>
+                       <span>You marked resolved</span>
+                       <span class="social-count">${social.resolve_count ?? 0}/3</span>
+                   </div>`
+                : `<button class="btn-social resolve-btn" id="cd-resolve-btn">
+                       <span class="social-icon">✓</span>
+                       <span>Mark Resolved</span>
+                       <span class="social-count" id="cd-resolve-count">${social.resolve_count ?? 0}/3</span>
+                   </button>`}
+        </div>
+    `;
+    document.getElementById('cd-confirm-btn')?.addEventListener('click', () => handleConfirm(c));
+    document.getElementById('cd-resolve-btn')?.addEventListener('click', () => handleResolve(c));
 
     renderComments(commentsEl, social.comments ?? [], user, c.complaint_id);
 }
 
 async function handleConfirm(c) {
+    const user = await Auth.getCurrentUser();
+    if (!user) { showLoginToast(); return; }
+
     const btn = document.getElementById('cd-confirm-btn');
     if (!btn || btn.disabled) return;
     btn.disabled = true;
@@ -275,6 +284,9 @@ async function handleConfirm(c) {
 }
 
 async function handleResolve(c) {
+    const user = await Auth.getCurrentUser();
+    if (!user) { showLoginToast(); return; }
+
     const btn = document.getElementById('cd-resolve-btn');
     if (!btn || btn.disabled) return;
     if (!confirm('Mark this complaint as resolved? 3 confirmations will remove it.')) return;
@@ -320,12 +332,11 @@ function renderComments(container, comments, user, complaintId) {
         </div>
     `).join('');
 
-    const addForm = user
-        ? `<div class="comment-form">
-               <textarea id="cd-comment-input" class="comment-input" rows="2" placeholder="Add a comment…"></textarea>
-               <button class="btn btn-comment-submit" id="cd-comment-submit">Post</button>
-           </div>`
-        : `<p class="comments-login-hint"><a href="login.html">Login</a> to add a comment</p>`;
+    const addForm = `
+        <div class="comment-form">
+            <textarea id="cd-comment-input" class="comment-input" rows="2" placeholder="Add a comment…"></textarea>
+            <button class="btn btn-comment-submit" id="cd-comment-submit">Post</button>
+        </div>`;
 
     container.innerHTML = `
         <div class="comments-header">
@@ -336,12 +347,13 @@ function renderComments(container, comments, user, complaintId) {
         ${addForm}
     `;
 
-    if (user) {
-        document.getElementById('cd-comment-submit')?.addEventListener('click', () => handleAddComment(complaintId, user));
-    }
+    document.getElementById('cd-comment-submit')?.addEventListener('click', () => handleAddComment(complaintId, user));
 }
 
 async function handleAddComment(complaintId, user) {
+    const currentUser = user || await Auth.getCurrentUser();
+    if (!currentUser) { showLoginToast(); return; }
+
     const input = document.getElementById('cd-comment-input');
     const submitBtn = document.getElementById('cd-comment-submit');
     if (!input || !submitBtn) return;
@@ -362,10 +374,10 @@ async function handleAddComment(complaintId, user) {
         });
         if (!res.ok) throw new Error(await res.text());
 
-        const uid = user?.id ?? '';
+        const uid = currentUser?.id ?? '';
         const r = await fetch(`/api/complaints/${complaintId}/social${uid ? `?user_id=${uid}` : ''}`);
         const social = await r.json();
-        renderComments(document.getElementById('comments-section'), social.comments ?? [], user, complaintId);
+        renderComments(document.getElementById('comments-section'), social.comments ?? [], currentUser, complaintId);
     } catch (e) {
         alert('Could not post comment: ' + e.message);
         submitBtn.disabled = false;
