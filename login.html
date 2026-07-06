@@ -59,6 +59,13 @@
             if (loggedIn) window.location.replace('index.html');
         });
 
+        // Show a notice when auto-logout redirected here.
+        if (new URLSearchParams(window.location.search).get('reason') === 'session_expired') {
+            var errEl = document.getElementById('email-error');
+            errEl.textContent = 'Your session expired after 2 hours. Please sign in again.';
+            errEl.style.display = 'block';
+        }
+
         document.getElementById('send-otp-btn').addEventListener('click', async function () {
             var email = document.getElementById('login-email').value.trim();
             var errEl = document.getElementById('email-error');

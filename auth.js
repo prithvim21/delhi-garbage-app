@@ -17,6 +17,29 @@ const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 
 const _client = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
+const _LOGIN_TIME_KEY = 'auth_login_time';
+const _AUTO_LOGOUT_MS = 2 * 60 * 60 * 1000; // 2 hours
+let _autoLogoutTimer = null;
+
+function _scheduleAutoLogout() {
+    const loginTime = parseInt(localStorage.getItem(_LOGIN_TIME_KEY), 10);
+    if (!loginTime) return;
+    const remaining = _AUTO_LOGOUT_MS - (Date.now() - loginTime);
+    if (remaining <= 0) {
+        _triggerAutoLogout();
+        return;
+    }
+    clearTimeout(_autoLogoutTimer);
+    _autoLogoutTimer = setTimeout(_triggerAutoLogout, remaining);
+}
+
+async function _triggerAutoLogout() {
+    _autoLogoutTimer = null;
+    localStorage.removeItem(_LOGIN_TIME_KEY);
+    await _client.auth.signOut();
+    window.location.href = 'login.html?reason=session_expired';
+}
+
 // Send a magic sign-in link to the given email address.
 async function sendOtp(email) {
     const { error } = await _client.auth.signInWithOtp({
@@ -41,6 +64,9 @@ async function verifyOtp(email, token) {
 
 // Sign the current user out.
 async function logout() {
+    clearTimeout(_autoLogoutTimer);
+    _autoLogoutTimer = null;
+    localStorage.removeItem(_LOGIN_TIME_KEY);
     const { error } = await _client.auth.signOut();
     if (error) throw error;
 }
@@ -83,6 +109,7 @@ async function _renderAuthNav() {
 
     const user = await getCurrentUser();
     if (!user) return;
+    _scheduleAutoLogout();
 
     nav.innerHTML = `
         <span class="auth-email" title="${user.email}">${user.email}</span>
@@ -94,7 +121,20 @@ async function _renderAuthNav() {
     });
 }
 
-_client.auth.onAuthStateChange(() => _renderAuthNav());
+_client.auth.onAuthStateChange((event) => {
+    if (event === 'SIGNED_IN') {
+        // Record the first login time; don't overwrite on subsequent token refreshes.
+        if (!localStorage.getItem(_LOGIN_TIME_KEY)) {
+            localStorage.setItem(_LOGIN_TIME_KEY, Date.now().toString());
+        }
+        _scheduleAutoLogout();
+    } else if (event === 'SIGNED_OUT') {
+        clearTimeout(_autoLogoutTimer);
+        _autoLogoutTimer = null;
+        localStorage.removeItem(_LOGIN_TIME_KEY);
+    }
+    _renderAuthNav();
+});
 _renderAuthNav();
 
 async function getAccessToken() {
