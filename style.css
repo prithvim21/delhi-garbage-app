@@ -999,6 +999,21 @@ body {
     color: var(--text-muted);
 }
 
+.loc-gmaps {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.gmaps-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    min-height: 1em;
+}
+
+.gmaps-hint.ok  { color: var(--accent); font-weight: 600; }
+.gmaps-hint.err { color: #f0506e; }
+
 .report-map {
     height: 220px;
     width: 100%;

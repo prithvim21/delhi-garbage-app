@@ -13,6 +13,9 @@ import os
 import json
 import uuid
 import pathlib
+import asyncio
+import http.client
+from urllib.parse import urlparse
 
 from fastapi import FastAPI, HTTPException, UploadFile, File, Form, Depends, Header
 from pydantic import BaseModel
@@ -99,6 +102,44 @@ def get_mla(constituency_name: str):
     return res.data[0]
 
 
+# =========================== Google Maps short-link resolver ===============
+
+_GMAPS_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.5",
+}
+
+def _follow_redirects(url: str, max_hops: int = 10) -> str:
+    for _ in range(max_hops):
+        p = urlparse(url)
+        ConnCls = http.client.HTTPSConnection if p.scheme == "https" else http.client.HTTPConnection
+        conn = ConnCls(p.netloc, timeout=8)
+        path = (p.path or "/") + (f"?{p.query}" if p.query else "")
+        conn.request("GET", path, headers=_GMAPS_HEADERS)
+        resp = conn.getresponse()
+        location = resp.getheader("Location", "")
+        conn.close()
+        if resp.status in (301, 302, 303, 307, 308) and location:
+            url = location if location.startswith("http") else f"{p.scheme}://{p.netloc}{location}"
+        else:
+            break
+    return url
+
+
+@app.get("/api/resolve-gmaps")
+async def resolve_gmaps(url: str):
+    """Follow a maps.app.goo.gl short link and return the full Google Maps URL."""
+    hostname = urlparse(url).hostname or ""
+    if hostname not in ("maps.app.goo.gl", "goo.gl"):
+        raise HTTPException(status_code=400, detail="Only maps.app.goo.gl short links are supported.")
+    try:
+        final_url = await asyncio.to_thread(_follow_redirects, url)
+        return {"url": final_url}
+    except Exception as exc:
+        raise HTTPException(status_code=502, detail=f"Could not resolve link: {exc}")
+
+
 # =========================== Complaints ===================================
 
 BUCKET = "complaint_image"
@@ -151,6 +192,11 @@ async def create_complaint(
     photo: UploadFile | None = File(None),
 ):
     ward_no = ward_for_point(longitude, latitude)
+    if ward_no is None:
+        raise HTTPException(
+            status_code=400,
+            detail="Location is outside the Delhi MCD area. Please select a point within the municipal wards."
+        )
 
     photo_url = None
     if photo is not None and photo.filename:

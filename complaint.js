@@ -7,6 +7,7 @@
     let modalMap = null;          // leaflet map inside the modal
     let pickedMarker = null;      // marker for the chosen location
     let picked = null;            // { lat, lng }
+    let wardsFeatures = null;     // GeoJSON features loaded once for boundary check
 
     // ---- inject the floating button + modal markup -----------------------
     const html = `
@@ -43,7 +44,12 @@
                             <button type="button" class="btn ghost" id="report-locate">
                                 📍 Use my current location
                             </button>
-                            <span class="loc-hint">or tap the map to pin the exact spot</span>
+                            <span class="loc-hint">or tap the map to drop a pin</span>
+                        </div>
+                        <div class="loc-gmaps">
+                            <input type="text" id="report-gmaps"
+                                   placeholder="Or paste a Google Maps link…" autocomplete="off">
+                            <span id="report-gmaps-hint" class="gmaps-hint"></span>
                         </div>
                         <div id="report-map" class="report-map"></div>
                         <div class="loc-coords" id="report-coords">No location selected yet</div>
@@ -69,6 +75,57 @@
     const status = document.getElementById("report-status");
     const coords = document.getElementById("report-coords");
 
+    // ---- MCD boundary helpers --------------------------------------------
+    async function loadWards() {
+        if (wardsFeatures) return;
+        try {
+            const res = await fetch("/delhi_wards.geojson");
+            wardsFeatures = (await res.json()).features;
+        } catch (_) { /* fail open if fetch fails */ }
+    }
+
+    function _pointInRing(x, y, ring) {
+        let inside = false, j = ring.length - 1;
+        for (let i = 0; i < ring.length; i++) {
+            const xi = ring[i][0], yi = ring[i][1];
+            const xj = ring[j][0], yj = ring[j][1];
+            if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi)
+                inside = !inside;
+            j = i;
+        }
+        return inside;
+    }
+
+    function isInMCD(lat, lng) {
+        if (!wardsFeatures) return true; // not loaded yet — fail open
+        for (const f of wardsFeatures) {
+            const geom = f.geometry;
+            const polys = geom.type === "Polygon" ? [geom.coordinates] : geom.coordinates;
+            for (const poly of polys) {
+                if (_pointInRing(lng, lat, poly[0])) {
+                    if (!poly.slice(1).some(h => _pointInRing(lng, lat, h))) return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    // Validates location is inside MCD before calling setPicked.
+    // hintEl: element to show error in (Google Maps field); omit to use status bar.
+    // Returns true if accepted, false if rejected.
+    function trySetPicked(lat, lng, hintEl) {
+        if (!isInMCD(lat, lng)) {
+            const msg = "This location is outside the Delhi MCD area — only complaints within MCD wards can be submitted.";
+            if (hintEl) { hintEl.textContent = msg; hintEl.className = "gmaps-hint err"; }
+            else { status.textContent = msg; }
+            return false;
+        }
+        if (hintEl) { hintEl.textContent = "✓ Location found"; hintEl.className = "gmaps-hint ok"; }
+        else { status.textContent = ""; }
+        setPicked(lat, lng);
+        return true;
+    }
+
     // ---- location helpers ------------------------------------------------
     function setPicked(lat, lng) {
         picked = { lat, lng };
@@ -79,21 +136,41 @@
             pickedMarker = L.marker([lat, lng], { draggable: true }).addTo(modalMap);
             pickedMarker.on("dragend", () => {
                 const p = pickedMarker.getLatLng();
-                setPicked(p.lat, p.lng);
+                if (!trySetPicked(p.lat, p.lng)) {
+                    // revert marker to last valid position
+                    pickedMarker.setLatLng([picked.lat, picked.lng]);
+                }
             });
         } else {
             pickedMarker.setLatLng([lat, lng]);
         }
     }
 
+    function parseGoogleMapsUrl(url) {
+        // https://www.google.com/maps/place/.../@28.6139,77.2090,15z/...
+        let m = url.match(/@(-?\d+\.?\d*),(-?\d+\.?\d*),/);
+        if (m) return { lat: parseFloat(m[1]), lng: parseFloat(m[2]) };
+        // ?q=28.6139,77.2090
+        m = url.match(/[?&]q=(-?\d+\.?\d*),(-?\d+\.?\d*)/);
+        if (m) return { lat: parseFloat(m[1]), lng: parseFloat(m[2]) };
+        // ?ll=28.6139,77.2090
+        m = url.match(/[?&]ll=(-?\d+\.?\d*),(-?\d+\.?\d*)/);
+        if (m) return { lat: parseFloat(m[1]), lng: parseFloat(m[2]) };
+        // data-encoded: !3d28.6139!4d77.2090
+        m = url.match(/!3d(-?\d+\.?\d*)!4d(-?\d+\.?\d*)/);
+        if (m) return { lat: parseFloat(m[1]), lng: parseFloat(m[2]) };
+        return null;
+    }
+
     function initModalMap() {
         if (modalMap) return;
+        loadWards(); // fire-and-forget; isInMCD fails open until resolved
         modalMap = L.map("report-map").setView([28.6139, 77.2090], 11);
         L.tileLayer(
             "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
             { attribution: "&copy; OpenStreetMap &copy; CARTO", subdomains: "abcd" }
         ).addTo(modalMap);
-        modalMap.on("click", (e) => setPicked(e.latlng.lat, e.latlng.lng));
+        modalMap.on("click", (e) => trySetPicked(e.latlng.lat, e.latlng.lng));
     }
 
     // ---- open / close ----------------------------------------------------
@@ -133,11 +210,41 @@
                 status.textContent = "";
                 const { latitude, longitude } = pos.coords;
                 modalMap.setView([latitude, longitude], 15);
-                setPicked(latitude, longitude);
+                trySetPicked(latitude, longitude);
             },
             (err) => { status.textContent = "Could not get location: " + err.message; },
             { enableHighAccuracy: true, timeout: 10000 }
         );
+    });
+
+    document.getElementById("report-gmaps").addEventListener("input", async (e) => {
+        const hint = document.getElementById("report-gmaps-hint");
+        let val = e.target.value.trim();
+        if (!val) { hint.textContent = ""; hint.className = "gmaps-hint"; return; }
+
+        // Short links (maps.app.goo.gl) need server-side redirect resolution
+        if (val.includes("maps.app.goo.gl") || (val.includes("goo.gl") && val.includes("maps"))) {
+            hint.textContent = "Resolving link…";
+            hint.className = "gmaps-hint";
+            try {
+                const res = await fetch(`/api/resolve-gmaps?url=${encodeURIComponent(val)}`);
+                if (!res.ok) throw new Error();
+                val = (await res.json()).url;
+            } catch (_) {
+                hint.textContent = "Couldn't resolve this short link — check your connection and try again.";
+                hint.className = "gmaps-hint err";
+                return;
+            }
+        }
+
+        const parsed = parseGoogleMapsUrl(val);
+        if (parsed) {
+            modalMap.setView([parsed.lat, parsed.lng], 16);
+            trySetPicked(parsed.lat, parsed.lng, hint);
+        } else {
+            hint.textContent = "Couldn't read coordinates — try copying the link from Google Maps → Share → Copy link";
+            hint.className = "gmaps-hint err";
+        }
     });
 
     // ---- submit ----------------------------------------------------------
@@ -176,6 +283,11 @@
             picked = null;
             coords.textContent = "No location selected yet";
             coords.classList.remove("set");
+            const gmapsInput = document.getElementById("report-gmaps");
+            const gmapsHint = document.getElementById("report-gmaps-hint");
+            gmapsInput.value = "";
+            gmapsHint.textContent = "";
+            gmapsHint.className = "gmaps-hint";
 
             // refresh whichever view we're on
             if (window.reloadComplaintCounts) window.reloadComplaintCounts();
