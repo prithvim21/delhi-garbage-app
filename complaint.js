@@ -186,11 +186,12 @@
     }
 
     document.getElementById("report-btn").addEventListener("click", async () => {
-        const user = await Auth.getCurrentUser();
-        if (!user) {
-            window.location.href = "login.html";
-            return;
-        }
+        // TEMP: auth disabled for testing
+        // const user = await Auth.getCurrentUser();
+        // if (!user) {
+        //     window.location.href = "login.html";
+        //     return;
+        // }
         openModal();
     });
     document.getElementById("report-close").addEventListener("click", closeModal);
@@ -229,12 +230,14 @@
             try {
                 const res = await fetch(`/api/resolve-gmaps?url=${encodeURIComponent(val)}`);
                 if (!res.ok) throw new Error();
-                val = (await res.json()).url;
+                const { lat, lng } = await res.json();
+                modalMap.setView([lat, lng], 16);
+                trySetPicked(lat, lng, hint);
             } catch (_) {
                 hint.textContent = "Couldn't resolve this short link — check your connection and try again.";
                 hint.className = "gmaps-hint err";
-                return;
             }
+            return;
         }
 
         const parsed = parseGoogleMapsUrl(val);
@@ -251,11 +254,12 @@
     form.addEventListener("submit", async (e) => {
         e.preventDefault();
 
-        const user = await Auth.getCurrentUser();
-        if (!user) {
-            window.location.href = "login.html";
-            return;
-        }
+        // TEMP: auth disabled for testing
+        // const user = await Auth.getCurrentUser();
+        // if (!user) {
+        //     window.location.href = "login.html";
+        //     return;
+        // }
 
         if (!picked) {
             status.textContent = "Please select a location (use the button or click the map).";

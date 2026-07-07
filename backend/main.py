@@ -10,12 +10,13 @@ Then open http://localhost:8000
 """
 
 import os
+import re
 import json
 import uuid
 import pathlib
 import asyncio
 import http.client
-from urllib.parse import urlparse
+from urllib.parse import urlparse, parse_qs, unquote
 
 from fastapi import FastAPI, HTTPException, UploadFile, File, Form, Depends, Header
 from pydantic import BaseModel
@@ -110,7 +111,9 @@ _GMAPS_HEADERS = {
     "Accept-Language": "en-US,en;q=0.5",
 }
 
-def _follow_redirects(url: str, max_hops: int = 10) -> str:
+def _follow_redirects(url: str, max_hops: int = 10) -> tuple:
+    """Follow HTTP redirects. Returns (final_url, response_body_bytes)."""
+    body = b""
     for _ in range(max_hops):
         p = urlparse(url)
         ConnCls = http.client.HTTPSConnection if p.scheme == "https" else http.client.HTTPConnection
@@ -119,23 +122,63 @@ def _follow_redirects(url: str, max_hops: int = 10) -> str:
         conn.request("GET", path, headers=_GMAPS_HEADERS)
         resp = conn.getresponse()
         location = resp.getheader("Location", "")
-        conn.close()
         if resp.status in (301, 302, 303, 307, 308) and location:
+            conn.close()
             url = location if location.startswith("http") else f"{p.scheme}://{p.netloc}{location}"
-        else:
-            break
-    return url
+            continue
+        body = resp.read(500_000)
+        conn.close()
+        break
+    return url, body
+
+
+_COORD_PATTERNS = [
+    re.compile(r'@(-?\d+\.?\d*),(-?\d+\.?\d*),'),
+    re.compile(r'!3d(-?\d+\.?\d*)!4d(-?\d+\.?\d*)'),
+    re.compile(r'[?&]q=(-?\d+\.?\d*),(-?\d+\.?\d*)'),
+    re.compile(r'[?&]ll=(-?\d+\.?\d*),(-?\d+\.?\d*)'),
+]
+
+def _extract_coords(text: str):
+    """Return (lat, lng) from a URL or text blob, or None."""
+    for pat in _COORD_PATTERNS:
+        m = pat.search(text)
+        if m:
+            return float(m.group(1)), float(m.group(2))
+    return None
 
 
 @app.get("/api/resolve-gmaps")
 async def resolve_gmaps(url: str):
-    """Follow a maps.app.goo.gl short link and return the full Google Maps URL."""
+    """Follow a maps.app.goo.gl short link and return coordinates."""
     hostname = urlparse(url).hostname or ""
     if hostname not in ("maps.app.goo.gl", "goo.gl"):
         raise HTTPException(status_code=400, detail="Only maps.app.goo.gl short links are supported.")
     try:
-        final_url = await asyncio.to_thread(_follow_redirects, url)
-        return {"url": final_url}
+        final_url, body = await asyncio.to_thread(_follow_redirects, url)
+
+        # Datacenter IPs often land on a consent page — extract the real maps URL
+        parsed = urlparse(final_url)
+        if "consent.google.com" in (parsed.hostname or ""):
+            qs = parse_qs(parsed.query)
+            continues = qs.get("continue", [])
+            if continues:
+                final_url = unquote(continues[0])
+
+        # Try the final URL first
+        coords = _extract_coords(final_url)
+        if coords:
+            return {"lat": coords[0], "lng": coords[1]}
+
+        # Fall back: scan the HTML body for any embedded coordinate patterns
+        if body:
+            coords = _extract_coords(body.decode("utf-8", errors="ignore"))
+            if coords:
+                return {"lat": coords[0], "lng": coords[1]}
+
+        raise HTTPException(status_code=422, detail="Could not extract coordinates from this link.")
+    except HTTPException:
+        raise
     except Exception as exc:
         raise HTTPException(status_code=502, detail=f"Could not resolve link: {exc}")
 
