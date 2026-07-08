@@ -15,7 +15,7 @@ import json
 import uuid
 import pathlib
 import asyncio
-import http.client
+import requests as _requests
 from urllib.parse import urlparse, parse_qs, unquote
 
 from fastapi import FastAPI, HTTPException, UploadFile, File, Form, Depends, Header
@@ -111,40 +111,65 @@ _GMAPS_HEADERS = {
     "Accept-Language": "en-US,en;q=0.5",
 }
 
-def _follow_redirects(url: str, max_hops: int = 10) -> tuple:
-    """Follow HTTP redirects. Returns (final_url, response_body_bytes)."""
-    body = b""
-    for _ in range(max_hops):
-        p = urlparse(url)
-        ConnCls = http.client.HTTPSConnection if p.scheme == "https" else http.client.HTTPConnection
-        conn = ConnCls(p.netloc, timeout=8)
-        path = (p.path or "/") + (f"?{p.query}" if p.query else "")
-        conn.request("GET", path, headers=_GMAPS_HEADERS)
-        resp = conn.getresponse()
-        location = resp.getheader("Location", "")
-        if resp.status in (301, 302, 303, 307, 308) and location:
-            conn.close()
-            url = location if location.startswith("http") else f"{p.scheme}://{p.netloc}{location}"
-            continue
-        body = resp.read(500_000)
-        conn.close()
-        break
-    return url, body
+def _fetch_gmaps(url: str) -> tuple:
+    """Follow a Google Maps URL using a cookie-aware session.
+    If Google redirects to a consent page, fetches the real maps URL behind it.
+    Returns (final_url, body_text).
+    """
+    session = _requests.Session()
+    session.headers.update(_GMAPS_HEADERS)
+    resp = session.get(url, timeout=10, allow_redirects=True)
+    final_url, body = resp.url, resp.text
+
+    parsed = urlparse(final_url)
+    if "consent.google.com" in (parsed.hostname or ""):
+        qs = parse_qs(parsed.query)
+        continues = qs.get("continue", [])
+        if continues:
+            maps_url = unquote(continues[0])
+            resp2 = session.get(maps_url, timeout=10, allow_redirects=True)
+            final_url, body = resp2.url, resp2.text
+
+    return final_url, body
 
 
 _COORD_PATTERNS = [
-    re.compile(r'@(-?\d+\.?\d*),(-?\d+\.?\d*),'),
-    re.compile(r'!3d(-?\d+\.?\d*)!4d(-?\d+\.?\d*)'),
-    re.compile(r'[?&]q=(-?\d+\.?\d*),(-?\d+\.?\d*)'),
-    re.compile(r'[?&]ll=(-?\d+\.?\d*),(-?\d+\.?\d*)'),
+    # (lat, lng) order
+    (re.compile(r'@(-?\d+\.?\d*),(-?\d+\.?\d*),'), 1, 2),
+    (re.compile(r'!3d(-?\d+\.?\d*)!4d(-?\d+\.?\d*)'), 1, 2),
+    (re.compile(r'[?&]q=(-?\d+\.?\d*),(-?\d+\.?\d*)'), 1, 2),
+    (re.compile(r'[?&]ll=(-?\d+\.?\d*),(-?\d+\.?\d*)'), 1, 2),
+    (re.compile(r'staticmap\?[^"\']*center=(-?\d+\.?\d*),(-?\d+\.?\d*)'), 1, 2),
+    # Google place data uses !2dlng!3dlat order
+    (re.compile(r'!2d(-?\d+\.?\d*)!3d(-?\d+\.?\d*)'), 2, 1),
 ]
 
 def _extract_coords(text: str):
     """Return (lat, lng) from a URL or text blob, or None."""
-    for pat in _COORD_PATTERNS:
+    for pat, lat_grp, lng_grp in _COORD_PATTERNS:
         m = pat.search(text)
         if m:
-            return float(m.group(1)), float(m.group(2))
+            return float(m.group(lat_grp)), float(m.group(lng_grp))
+    return None
+
+
+def _geocode_place_name(place_name: str):
+    """Geocode a place name via Nominatim OSM. Returns (lat, lng) or None."""
+    import urllib.request
+    from urllib.parse import quote as url_quote
+    url = (f"https://nominatim.openstreetmap.org/search"
+           f"?q={url_quote(place_name)}&format=json&limit=1&countrycodes=in")
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "DelhiGarbageApp/1.0 (prithvimehta21@gmail.com)",
+        "Accept": "application/json",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            results = json.loads(resp.read())
+            if results:
+                return float(results[0]["lat"]), float(results[0]["lon"])
+    except Exception:
+        pass
     return None
 
 
@@ -155,15 +180,7 @@ async def resolve_gmaps(url: str):
     if hostname not in ("maps.app.goo.gl", "goo.gl"):
         raise HTTPException(status_code=400, detail="Only maps.app.goo.gl short links are supported.")
     try:
-        final_url, body = await asyncio.to_thread(_follow_redirects, url)
-
-        # Datacenter IPs often land on a consent page — extract the real maps URL
-        parsed = urlparse(final_url)
-        if "consent.google.com" in (parsed.hostname or ""):
-            qs = parse_qs(parsed.query)
-            continues = qs.get("continue", [])
-            if continues:
-                final_url = unquote(continues[0])
+        final_url, body = await asyncio.to_thread(_fetch_gmaps, url)
 
         # Try the final URL first
         coords = _extract_coords(final_url)
@@ -172,7 +189,28 @@ async def resolve_gmaps(url: str):
 
         # Fall back: scan the HTML body for any embedded coordinate patterns
         if body:
-            coords = _extract_coords(body.decode("utf-8", errors="ignore"))
+            coords = _extract_coords(unquote(body))
+            if coords:
+                return {"lat": coords[0], "lng": coords[1]}
+
+        # Final fallback: extract place name from URL path and geocode it
+        path_parts = [p for p in urlparse(final_url).path.split("/") if p]
+        if "place" in path_parts:
+            from urllib.parse import quote as url_quote
+            raw = path_parts[path_parts.index("place") + 1]
+            place_name = unquote(raw).replace("+", " ").split("/")[0]
+
+            # maps.google.com/maps?q= redirect lands on the full @lat,lng URL
+            search_final, _ = await asyncio.to_thread(
+                _fetch_gmaps,
+                f"https://maps.google.com/maps?q={url_quote(place_name)}"
+            )
+            coords = _extract_coords(search_final)
+            if coords:
+                return {"lat": coords[0], "lng": coords[1]}
+
+            # Nominatim OSM geocoding (free, no API key)
+            coords = await asyncio.to_thread(_geocode_place_name, place_name)
             if coords:
                 return {"lat": coords[0], "lng": coords[1]}
 

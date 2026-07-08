@@ -186,12 +186,11 @@
     }
 
     document.getElementById("report-btn").addEventListener("click", async () => {
-        // TEMP: auth disabled for testing
-        // const user = await Auth.getCurrentUser();
-        // if (!user) {
-        //     window.location.href = "login.html";
-        //     return;
-        // }
+        const user = await Auth.getCurrentUser();
+        if (!user) {
+            window.location.href = "login.html";
+            return;
+        }
         openModal();
     });
     document.getElementById("report-close").addEventListener("click", closeModal);
@@ -229,12 +228,17 @@
             hint.className = "gmaps-hint";
             try {
                 const res = await fetch(`/api/resolve-gmaps?url=${encodeURIComponent(val)}`);
-                if (!res.ok) throw new Error();
-                const { lat, lng } = await res.json();
+                const data = await res.json();
+                if (!res.ok) {
+                    hint.textContent = data.detail || "Couldn't resolve this short link.";
+                    hint.className = "gmaps-hint err";
+                    return;
+                }
+                const { lat, lng } = data;
                 modalMap.setView([lat, lng], 16);
                 trySetPicked(lat, lng, hint);
-            } catch (_) {
-                hint.textContent = "Couldn't resolve this short link — check your connection and try again.";
+            } catch (err) {
+                hint.textContent = "Network error resolving link: " + err.message;
                 hint.className = "gmaps-hint err";
             }
             return;
@@ -254,12 +258,11 @@
     form.addEventListener("submit", async (e) => {
         e.preventDefault();
 
-        // TEMP: auth disabled for testing
-        // const user = await Auth.getCurrentUser();
-        // if (!user) {
-        //     window.location.href = "login.html";
-        //     return;
-        // }
+        const user = await Auth.getCurrentUser();
+        if (!user) {
+            window.location.href = "login.html";
+            return;
+        }
 
         if (!picked) {
             status.textContent = "Please select a location (use the button or click the map).";
