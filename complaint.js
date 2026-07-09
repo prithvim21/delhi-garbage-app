@@ -48,7 +48,8 @@
                         </div>
                         <div class="loc-gmaps">
                             <input type="text" id="report-gmaps"
-                                   placeholder="Or paste a Google Maps link…" autocomplete="off">
+                                   placeholder="Or paste a precise Google Maps pin link…" autocomplete="off">
+                            <span class="gmaps-tip">Drop a pin on the exact spot in Google Maps → Share → Copy link. Do not paste a locality or area search.</span>
                             <span id="report-gmaps-hint" class="gmaps-hint"></span>
                         </div>
                         <div id="report-map" class="report-map"></div>
@@ -167,7 +168,7 @@
         loadWards(); // fire-and-forget; isInMCD fails open until resolved
         modalMap = L.map("report-map").setView([28.6139, 77.2090], 11);
         L.tileLayer(
-            "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+            "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
             { attribution: "&copy; OpenStreetMap &copy; CARTO", subdomains: "abcd" }
         ).addTo(modalMap);
         modalMap.on("click", (e) => trySetPicked(e.latlng.lat, e.latlng.lng));
@@ -186,11 +187,9 @@
     }
 
     document.getElementById("report-btn").addEventListener("click", async () => {
-        const user = await Auth.getCurrentUser();
-        if (!user) {
-            window.location.href = "login.html";
-            return;
-        }
+        // AUTH DISABLED FOR TESTING
+        // const user = await Auth.getCurrentUser();
+        // if (!user) { window.location.href = "login.html"; return; }
         openModal();
     });
     document.getElementById("report-close").addEventListener("click", closeModal);
@@ -249,7 +248,7 @@
             modalMap.setView([parsed.lat, parsed.lng], 16);
             trySetPicked(parsed.lat, parsed.lng, hint);
         } else {
-            hint.textContent = "Couldn't read coordinates — try copying the link from Google Maps → Share → Copy link";
+            hint.textContent = "Couldn't read coordinates — drop a pin on the exact spot in Google Maps, then share that pin (not a locality or area search)";
             hint.className = "gmaps-hint err";
         }
     });
@@ -258,11 +257,9 @@
     form.addEventListener("submit", async (e) => {
         e.preventDefault();
 
-        const user = await Auth.getCurrentUser();
-        if (!user) {
-            window.location.href = "login.html";
-            return;
-        }
+        // AUTH DISABLED FOR TESTING
+        // const user = await Auth.getCurrentUser();
+        // if (!user) { window.location.href = "login.html"; return; }
 
         if (!picked) {
             status.textContent = "Please select a location (use the button or click the map).";

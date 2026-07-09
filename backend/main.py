@@ -180,27 +180,32 @@ async def resolve_gmaps(url: str):
     if hostname not in ("maps.app.goo.gl", "goo.gl"):
         raise HTTPException(status_code=400, detail="Only maps.app.goo.gl short links are supported.")
     try:
-        final_url, body = await asyncio.to_thread(_fetch_gmaps, url)
+        final_url, _ = await asyncio.to_thread(_fetch_gmaps, url)
 
-        # Try the final URL first
+        # 1. Try coordinates directly from the resolved URL
         coords = _extract_coords(final_url)
         if coords:
             return {"lat": coords[0], "lng": coords[1]}
 
-        # Fall back: scan the HTML body for any embedded coordinate patterns
-        if body:
-            coords = _extract_coords(unquote(body))
-            if coords:
-                return {"lat": coords[0], "lng": coords[1]}
+        # 2. Extract a place name / search query for geocoding fallback
+        parsed_final = urlparse(final_url)
+        path_parts = [p for p in parsed_final.path.split("/") if p]
+        qs = parse_qs(parsed_final.query)
 
-        # Final fallback: extract place name from URL path and geocode it
-        path_parts = [p for p in urlparse(final_url).path.split("/") if p]
+        place_name = None
         if "place" in path_parts:
-            from urllib.parse import quote as url_quote
-            raw = path_parts[path_parts.index("place") + 1]
-            place_name = unquote(raw).replace("+", " ").split("/")[0]
+            idx = path_parts.index("place")
+            if idx + 1 < len(path_parts):
+                place_name = unquote(path_parts[idx + 1]).replace("+", " ").split("/")[0]
+        elif "q" in qs:
+            q_val = qs["q"][0]
+            # Only use as a text query — numeric coords would have been caught above
+            if not re.match(r'^-?\d+\.?\d*,-?\d+\.?\d*$', q_val):
+                place_name = q_val
 
-            # maps.google.com/maps?q= redirect lands on the full @lat,lng URL
+        if place_name:
+            from urllib.parse import quote as url_quote
+            # maps.google.com/maps?q= redirect usually resolves to a URL with @lat,lng
             search_final, _ = await asyncio.to_thread(
                 _fetch_gmaps,
                 f"https://maps.google.com/maps?q={url_quote(place_name)}"
@@ -214,7 +219,10 @@ async def resolve_gmaps(url: str):
             if coords:
                 return {"lat": coords[0], "lng": coords[1]}
 
-        raise HTTPException(status_code=422, detail="Could not extract coordinates from this link.")
+        raise HTTPException(
+            status_code=422,
+            detail=f"Could not extract coordinates. Resolved to: {final_url}"
+        )
     except HTTPException:
         raise
     except Exception as exc:
